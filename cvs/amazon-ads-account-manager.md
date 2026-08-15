@@ -10,11 +10,11 @@ Tailored for: **Amazon, Ads Account Manager, Amazon Advertising, Bengaluru**
 
 ## Summary
 
-Seven years across ad agency and client-side marketing, with hands-on paid media ownership and direct advertiser and account relationships. Day to day this has meant campaign setup and end-to-end execution, spend pacing against weekly and monthly targets, performance analysis against client KPIs, and the review conversations where the numbers get defended. Currently a Key Account Manager on the marketing side at PHN Technology, owning renewal, retention and quarterly reviews for institutional accounts.
+Seven years in account management and client servicing across advertising agencies and client-side marketing. The core of the job has been owning the client relationship: understanding what the advertiser is trying to achieve, translating that into a campaign plan, holding the spend and the timeline, and sitting in the review where the numbers get explained and the next quarter gets agreed. Currently Key Account Manager, Marketing at PHN Technology, owning renewal, retention and quarterly reviews for institutional accounts. Paid media is run hands-on, not delegated.
 
 ## Qualifications against the posting
 
-**Basic qualification, Bachelor's degree with 2+ years in SEM, business development or sales within e-commerce, ad agency or e-commerce service provider domains:** met. BBA and B.Tech, plus five years agency-side (Impetus, Brand Aura, Pixelfox, Knowledge Units) with direct SEM and paid social ownership.
+**Basic qualification, Bachelor's degree with 2+ years in SEM, business development or sales within e-commerce, ad agency or e-commerce service provider domains:** met, with margin. Five years agency-side across Impetus, Brand Aura, Pixelfox and Knowledge Units, in client servicing and account management roles with direct SEM and paid social ownership.
 
 **Preferred, data analysis:** GA4, Looker Studio, Tableau, funnel and cohort analysis, A/B testing.
 **Preferred, email marketing platform:** email marketing and Click to WhatsApp lifecycle programmes owned directly.
@@ -23,10 +23,10 @@ Seven years across ad agency and client-side marketing, with hands-on paid media
 
 ## Core capabilities, mapped to the role
 
+**Advertiser relationships and renewal.** Key account management and client servicing across seven years. Multiple concurrent accounts, quarterly reviews, renewal and retention ownership, escalation handling. B2B and D2C both.
 **Campaign execution end to end.** Brief to launch to optimization to reporting, across Google Ads (Search, Display, PMax) and Meta Ads (Ads Manager, Business Suite).
 **Spend pacing and goal ownership.** Budget management against weekly, monthly and event-led cadences. CPA and ROAS optimization, conversion optimization.
-**Performance analysis and course correction.** Reading campaign metrics against client KPIs, identifying the defect, recommending the change, implementing it, reporting the delta.
-**Advertiser relationships and renewal.** Key account management, client servicing, quarterly reviews, renewal and retention, escalation management, B2B and D2C both.
+**Performance analysis and course correction.** Reading campaign metrics against client KPIs, identifying the defect, recommending the change, implementing it, reporting the delta. Reporting is done in GA4, Looker Studio and Excel. This is applied marketing analysis, not a technical or engineering background.
 **Cross-functional working.** Creative, media, analytics and product teams, agency-side and in-house.
 
 ## Experience
@@ -54,7 +54,7 @@ Nov 2021 to Nov 2022 · Pune
 
 ### Social Media & Client Relations Manager · Impetus Advertising
 Jan 2019 to Nov 2021 · Pune
-- Client servicing and campaign delivery across concurrent accounts, in a full service advertising agency.
+- Client relations and campaign delivery across concurrent accounts in a full service advertising agency. Nearly three years of front-line client servicing: briefs, approvals, timelines, escalations and the day-to-day relationship.
 
 ## Honors
 DIGIES Gold · Foxglove Gold · Trendies Gold · Digixx Silver

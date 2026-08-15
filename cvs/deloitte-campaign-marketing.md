@@ -10,16 +10,17 @@ Tailored for: **Deloitte USI, Specialist Deputy Manager, Brand Marketing & Commu
 
 ## Summary
 
-Seven years running integrated marketing campaigns end to end across B2B, EdTech, FMCG, US D2C and hospitality, in agency and in-house settings. Work spans campaign planning, content strategy, paid advertising, agency and vendor management, budget ownership and performance reporting tied to business outcomes. Currently owning marketing for a key institutional account portfolio at PHN Technology. Every campaign below is published on the client or agency domain and can be verified.
+Seven years in account management, client servicing and integrated campaign marketing across B2B, EdTech, FMCG, US D2C and hospitality, in agency and in-house settings. The constant across all of it is owning the relationship and the campaign together: agreeing what the business needs, planning the campaign against it, managing the budget and the agencies, and reporting the outcome to the people who funded it. Currently owning marketing for a key institutional account portfolio at PHN Technology. Every campaign below is published on the client or agency domain and can be verified.
 
 ## Core capabilities, mapped to the role
 
+**Stakeholder engagement and account management.** Seven years of client servicing and key account ownership, agency-side and in-house. Multiple concurrent accounts, escalation handling, quarterly reviews, senior stakeholder relationships.
 **Strategic planning and integrated campaigns.** Multi-channel campaign planning across paid, social, search, content and events. Concurrent campaign ownership across several accounts.
 **Content and brand leadership.** Content strategy, editorial voice and brand messaging consistency across channels, including high-visibility launch campaigns.
+**Agency and vendor management.** Briefing, coordinating and holding creative, media and production partners to scope and deadline.
 **Channel and demand generation.** Meta Ads (Ads Manager, Business Suite), Google Ads (Search, Display, PMax), SEO/SEM support, email marketing, Click to WhatsApp, influencer and lifecycle programmes. Lead generation, customer acquisition and retention.
-**Measurement and optimization.** GA4, Looker Studio, Tableau. Funnel analysis, cohort analysis, A/B testing, CPA and ROAS optimization, conversion optimization, KPI and ROI reporting, leadership dashboards.
 **Financial and project management.** Campaign budget management, media mix decisions, forecast and spend tracking. Asana and JIRA for delivery.
-**Agency and stakeholder management.** Agency-side and client-side both. Multiple concurrent accounts, escalation handling, quarterly reviews, senior stakeholder engagement, cross-functional collaboration.
+**Measurement and reporting.** GA4, Looker Studio, Tableau, Excel. Funnel analysis, A/B testing, CPA and ROAS optimization, KPI and ROI reporting. Marketer-level analysis of campaign performance, not a technical or data-engineering background.
 
 ## Experience
 
@@ -50,7 +51,7 @@ Nov 2021 to Nov 2022 · Pune · Branding and digital strategy agency
 
 ### Social Media & Client Relations Manager · Impetus Advertising
 Jan 2019 to Nov 2021 · Pune · Full service advertising agency
-- Client servicing and campaign delivery across concurrent accounts. First ownership of budget, reporting and stakeholder escalation.
+- Client relations and campaign delivery across concurrent accounts. Nearly three years of front-line client servicing, and first ownership of budget, reporting and stakeholder escalation.
 
 ## Honors
 DIGIES Gold · Foxglove Gold · Trendies Gold · Digixx Silver
@@ -65,5 +66,6 @@ Bachelor of Technology, MIT ADT University
 
 - **MBA or Master's degree: not held.** JD lists it as preferred, not required. BBA and B.Tech only.
 - **Power BI, SharePoint, Power Automate: no verified experience.** Reporting and dashboard work has been in Looker Studio, Tableau and GA4. Transferable, not equivalent.
+- **Technical depth.** This JD leans on marketing operations: lead scoring models, funnel instrumentation, SEO/SEM bid strategy, workflow automation. My background is account management, client servicing and campaign strategy. The paid media and analytics work is hands-on at a marketer's level, not an operations engineer's. If the team expects someone to own the martech plumbing, this is the wrong seat.
 - **US professional services marketing: no direct exposure.** B2B and US D2C yes, US professional services no.
 - **Shift.** Role requires availability to 11:00 p.m. IST and a Hyderabad hybrid schedule. Relocation is acceptable; the shift is a decision to make consciously.

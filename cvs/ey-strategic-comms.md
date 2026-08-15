@@ -10,16 +10,16 @@ Tailored for: **EY GDS, Strategic Communications professional, Assistant Manager
 
 ## Summary
 
-Seven years building communications and content programmes for brands across B2B, FMCG, hospitality, EdTech and US D2C. The work is copy-led: finding the message, writing it, and running it across the channels where the audience actually is. Campaigns have been delivered under agency conditions, multiple accounts at once, on deadline, with senior client stakeholders in the room. Every campaign named below is published on the client or agency domain and can be read in full.
+Seven years in client servicing and account management, building communications and content programmes for brands across B2B, FMCG, hospitality, EdTech and US D2C. The work is copy-led and relationship-led in equal measure: finding the message, writing it, running it across the right channels, and defending the decisions to the senior stakeholders who signed off the budget. Delivered under agency conditions, several accounts at once, on deadline. Every campaign named below is published on the client or agency domain and can be read in full.
 
 ## Skills and attributes, mapped to the role
 
+**Managing senior stakeholders and client relationships.** Seven years of client servicing and account management, agency-side and in the current key account seat. This is the spine of the record, not a sideline to it.
 **Copywriting, editing and narrative craft.** Concept and copy ownership on national FMCG and hospitality campaigns. Editorial voice defined and held across long-running accounts.
 **Translating a business agenda into audience-centric communications.** Campaign messaging built from what the audience is already saying, not from the brand brief alone. The ITC Bingo campaign is the clearest example on record.
 **Campaign design and content development across channels.** Social, video, digital, search, email, events and influencer programmes.
-**Managing and advising senior stakeholders.** Client-facing at agency level and in the current key account seat. Quarterly reviews, escalation handling, recommendation and defence of creative decisions.
 **Coordinating designers, vendors and editorial teams.** Agency-side coordination across creative, media and production. Asana and JIRA for delivery tracking.
-**Measurement.** GA4, Looker Studio, Tableau. Reach, engagement and funnel reporting used to modify live programmes.
+**Measurement.** GA4, Looker Studio, Tableau. Reach, engagement and funnel reporting used to modify live programmes. Marketer-level analysis, not a technical background.
 **Working across time zones and virtual teams.** US D2C account work delivered from India.
 
 ## Experience
