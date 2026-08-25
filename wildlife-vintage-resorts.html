@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wildlife Vintage Resorts, Tadoba 2028 | Commercial Architecture</title>
-<meta name="description" content="Board-level commercial architecture for Wildlife Vintage Resorts, Tadoba 2028. Distribution, rate integrity, monsoon yield and the national spine. Prepared by Dhruv Sthapak.">
+<meta name="description" content="The commercial operating blueprint for Wildlife Vintage Resorts, Tadoba 2028. Distribution architecture, occasion funnels, rate integrity, monsoon yield and the four-sanctuary national spine. By Dhruv Sthapak, Head of Marketing &amp; Sales.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,15 +15,16 @@ tailwind.config = {
   theme: {
     extend: {
       colors: {
-        void:     '#070806',
-        bark:     '#0e120d',
-        teak:     '#141a12',
-        moss:     '#1d2618',
+        void:     '#040705',
+        bark:     '#090f0a',
+        teak:     '#101a12',
+        moss:     '#162619',
         gold:     '#c9a227',
-        goldsoft: '#e8c86a',
-        ember:    '#d8722c',
-        bone:     '#f2ede1',
-        bonesoft: '#a8a294',
+        goldsoft: '#e5c368',
+        ember:    '#d96b27',
+        aurora:   '#34d399',
+        bone:     '#f5f0e6',
+        bonesoft: '#ada798',
         bonefaint:'#6f6a5e'
       },
       fontFamily: {
@@ -38,9 +39,9 @@ tailwind.config = {
 </script>
 <style>
 :root{
-  --void:#070806; --bark:#0e120d; --teak:#141a12; --moss:#1d2618;
-  --gold:#c9a227; --goldsoft:#e8c86a; --ember:#d8722c;
-  --bone:#f2ede1; --bonesoft:#a8a294; --bonefaint:#6f6a5e;
+  --void:#040705; --bark:#090f0a; --teak:#101a12; --moss:#162619;
+  --gold:#c9a227; --goldsoft:#e5c368; --ember:#d96b27; --aurora:#34d399;
+  --bone:#f5f0e6; --bonesoft:#ada798; --bonefaint:#6f6a5e;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -51,15 +52,20 @@ body{
 }
 body.locked{overflow:hidden;height:100vh}
 
-/* ---------- WebGL stage ---------- */
-#webgl{position:fixed;inset:0;z-index:0;pointer-events:none}
+/* ---------- Ambient 2D stage ---------- */
+#biome{position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(120% 85% at 18% 8%, var(--biome-glow, rgba(229,195,104,.13)) 0%, rgba(0,0,0,0) 60%),
+    linear-gradient(168deg, var(--biome-a, #0a1207) 0%, var(--biome-b, #040705) 72%);
+  transition:background 1.4s linear}
+#ambient{position:fixed;inset:0;z-index:1;pointer-events:none}
 #stage-veil{position:fixed;inset:0;z-index:1;pointer-events:none;
-  background:radial-gradient(120% 80% at 50% 0%,rgba(0,0,0,0) 0%,rgba(7,8,6,.35) 55%,rgba(7,8,6,.88) 100%)}
+  background:radial-gradient(120% 80% at 50% 0%,rgba(0,0,0,0) 0%,rgba(4,7,5,.35) 55%,rgba(4,7,5,.88) 100%)}
 
 /* ---------- Volumetric god rays ---------- */
 .rays{position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden;mix-blend-mode:screen;opacity:.5}
 .ray{position:absolute;top:-45vh;width:14vw;height:190vh;transform-origin:top center;
-  background:linear-gradient(to bottom,rgba(232,200,106,.30),rgba(232,200,106,.10) 42%,rgba(232,200,106,0) 78%);
+  background:linear-gradient(to bottom,rgba(229,195,104,.30),rgba(229,195,104,.10) 42%,rgba(229,195,104,0) 78%);
   filter:blur(26px);animation:sway 17s ease-in-out infinite}
 .ray:nth-child(1){left:4%;transform:rotate(15deg);animation-delay:0s;opacity:.85}
 .ray:nth-child(2){left:26%;transform:rotate(11deg);width:9vw;animation-delay:-3.5s;opacity:.6}
@@ -70,7 +76,7 @@ body.locked{overflow:hidden;height:100vh}
   50%{transform:rotate(calc(var(--r,14deg) + 3deg)) translateX(2vw);opacity:.9}}
 
 /* ---------- Film grain ---------- */
-.grain{position:fixed;inset:-120%;z-index:60;pointer-events:none;opacity:.16;
+.grain{position:fixed;inset:-120%;z-index:60;pointer-events:none;opacity:.14;
   background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='4' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='300' height='300' filter='url(%23n)' opacity='.55'/></svg>");
   animation:grainshift 700ms steps(3) infinite}
 @keyframes grainshift{
@@ -82,17 +88,17 @@ body.locked{overflow:hidden;height:100vh}
   #cur-dot,#cur-ring{position:fixed;top:0;left:0;z-index:90;pointer-events:none;border-radius:999px;
     transform:translate3d(-100px,-100px,0)}
   #cur-dot{width:6px;height:6px;margin:-3px 0 0 -3px;background:var(--goldsoft);
-    box-shadow:0 0 12px rgba(232,200,106,.9)}
+    box-shadow:0 0 12px rgba(229,195,104,.9)}
   #cur-ring{width:38px;height:38px;margin:-19px 0 0 -19px;border:1px solid rgba(201,162,39,.55);
     backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);
     transition:width .28s cubic-bezier(.2,.8,.2,1),height .28s cubic-bezier(.2,.8,.2,1),
       margin .28s cubic-bezier(.2,.8,.2,1),background .28s,border-color .28s}
   #cur-ring.hot{width:74px;height:74px;margin:-37px 0 0 -37px;
-    background:rgba(201,162,39,.10);border-color:rgba(232,200,106,.9)}
+    background:rgba(201,162,39,.10);border-color:rgba(229,195,104,.9)}
 }
 
 /* ---------- Canopy overture ---------- */
-#overture{position:fixed;inset:0;z-index:80;background:#050604;display:flex;align-items:center;justify-content:center}
+#overture{position:fixed;inset:0;z-index:80;background:#030503;display:flex;align-items:center;justify-content:center}
 #overture.gone{pointer-events:none}
 .leaf-half{position:absolute;top:0;bottom:0;width:51%;will-change:transform;
   transition:transform 2.3s cubic-bezier(.76,0,.24,1)}
@@ -107,14 +113,14 @@ body.locked{overflow:hidden;height:100vh}
 
 /* ---------- Typography ---------- */
 .h-chapter{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:300;
-  line-height:1.02;letter-spacing:-.015em;
-  font-size:clamp(2.35rem,6.2vw,5.5rem);color:var(--bone)}
+  line-height:1.04;letter-spacing:-.015em;
+  font-size:clamp(2.1rem,5.8vw,5.2rem);color:var(--bone)}
 .h-display{font-family:'Syne',sans-serif;font-weight:800;letter-spacing:-.03em;text-transform:uppercase;
   line-height:.95;font-size:clamp(1.9rem,5vw,4.2rem)}
 .eyebrow{font-family:'JetBrains Mono',monospace;font-size:.66rem;letter-spacing:.34em;text-transform:uppercase;
   color:var(--gold)}
-.lede{font-size:clamp(1.02rem,1.32vw,1.24rem);line-height:1.78;color:#d6d0c2;font-weight:200;max-width:64ch}
-.dialogue{font-size:clamp(1rem,1.2vw,1.14rem);line-height:1.85;color:var(--bonesoft);font-weight:200;max-width:68ch}
+.lede{font-size:clamp(.98rem,1.32vw,1.2rem);line-height:1.8;color:#ddd6c8;font-weight:200;max-width:64ch}
+.dialogue{font-size:clamp(.95rem,1.18vw,1.12rem);line-height:1.8;color:var(--bonesoft);font-weight:200;max-width:68ch}
 .dialogue strong{color:var(--bone);font-weight:500}
 .pull{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;
   font-size:clamp(1.5rem,2.7vw,2.4rem);line-height:1.35;color:var(--goldsoft)}
@@ -148,14 +154,18 @@ body.locked{overflow:hidden;height:100vh}
 .tbl .figure{font-family:'JetBrains Mono',monospace;color:var(--goldsoft);white-space:nowrap}
 
 /* ---------- Sliders ---------- */
-.slider{-webkit-appearance:none;appearance:none;width:100%;height:2px;background:rgba(201,162,39,.22);outline:none;border-radius:2px}
+.slider{-webkit-appearance:none;appearance:none;width:100%;height:48px;padding:23px 0;
+  background:rgba(201,162,39,.22);background-clip:content-box;outline:none;border-radius:2px}
 .slider::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:999px;
-  background:var(--goldsoft);border:3px solid #0b0d09;box-shadow:0 0 0 1px var(--gold),0 0 22px rgba(232,200,106,.55);cursor:none}
+  background:var(--goldsoft);border:3px solid #040705;box-shadow:0 0 0 1px var(--gold),0 0 22px rgba(229,195,104,.55);cursor:none}
 .slider::-moz-range-thumb{width:20px;height:20px;border-radius:999px;background:var(--goldsoft);
-  border:3px solid #0b0d09;box-shadow:0 0 0 1px var(--gold),0 0 22px rgba(232,200,106,.55);cursor:none}
+  border:3px solid #040705;box-shadow:0 0 0 1px var(--gold),0 0 22px rgba(229,195,104,.55);cursor:none}
 
 /* ---------- Reveal ---------- */
-.rv{opacity:0;transform:translateY(34px)}
+.rv{opacity:0;transform:translateY(34px);
+  transition:opacity .95s cubic-bezier(.2,.8,.2,1),transform .95s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.bar{width:0;transition:width 1.3s cubic-bezier(.2,.8,.2,1)}
 @media (prefers-reduced-motion:reduce){
   .rv{opacity:1!important;transform:none!important}
   .grain,.ray{animation:none}
@@ -171,15 +181,63 @@ body.locked{overflow:hidden;height:100vh}
 
 .chapter{position:relative;z-index:4}
 .hairline{border-top:1px solid rgba(201,162,39,.14)}
-a.gold-link{color:var(--goldsoft);text-decoration:none;border-bottom:1px solid rgba(232,200,106,.35);
+a.gold-link{color:var(--goldsoft);text-decoration:none;border-bottom:1px solid rgba(229,195,104,.35);
   transition:border-color .3s,color .3s}
 a.gold-link:hover{color:#fff;border-color:#fff}
 .biome-chip{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.22em;text-transform:uppercase;
   color:var(--bonefaint);border:1px solid rgba(255,255,255,.09);padding:.3rem .55rem;border-radius:2px;
   transition:color .5s,border-color .5s,background .5s}
 .biome-chip.on{color:var(--void);background:var(--goldsoft);border-color:var(--goldsoft)}
+/* ---------- Sliding ray caustics ---------- */
+.caustics{position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden;
+  mix-blend-mode:screen;opacity:.30}
+.caustic{position:absolute;top:-30vh;height:170vh;width:38vw;
+  background:repeating-linear-gradient(102deg,
+    rgba(229,195,104,0) 0px, rgba(229,195,104,.11) 26px,
+    rgba(229,195,104,0) 62px, rgba(229,195,104,.06) 104px, rgba(229,195,104,0) 150px);
+  filter:blur(16px);animation:caustic-slide 26s linear infinite}
+.caustic:nth-child(2){left:34%;width:46vw;animation-duration:37s;animation-delay:-9s;opacity:.7}
+.caustic:nth-child(3){left:66%;width:34vw;animation-duration:31s;animation-delay:-18s;opacity:.55}
+@keyframes caustic-slide{
+  0%{transform:translateX(-24vw) skewX(-6deg)}
+  50%{transform:translateX(18vw) skewX(2deg)}
+  100%{transform:translateX(-24vw) skewX(-6deg)}}
+
+/* ---------- Multi-plane depth ---------- */
+.plane{will-change:transform}
+
+/* ---------- Mobile-first sticky pill navigation ---------- */
+#pillnav{position:fixed;left:0;right:0;bottom:0;z-index:66;
+  padding:.5rem max(.5rem,env(safe-area-inset-left)) calc(.5rem + env(safe-area-inset-bottom));
+  background:linear-gradient(to top,rgba(4,7,5,.96) 55%,rgba(4,7,5,0));
+  -webkit-overflow-scrolling:touch}
+#pillnav ol{display:flex;gap:.45rem;overflow-x:auto;list-style:none;margin:0;padding:.25rem;
+  scrollbar-width:none;scroll-snap-type:x proximity}
+#pillnav ol::-webkit-scrollbar{display:none}
+#pillnav a{display:flex;align-items:center;gap:.45rem;flex:none;scroll-snap-align:center;
+  min-height:48px;padding:0 1rem;border-radius:999px;
+  border:1px solid rgba(201,162,39,.26);background:rgba(22,38,25,.55);
+  backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);
+  font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--bonesoft);text-decoration:none;white-space:nowrap;
+  transition:color .3s,border-color .3s,background .3s}
+#pillnav a .rn{color:var(--gold);font-size:.56rem}
+#pillnav a.on{color:var(--void);background:var(--goldsoft);border-color:var(--goldsoft)}
+#pillnav a.on .rn{color:var(--void)}
+@media(min-width:1100px){#pillnav{display:none}}
+@media(max-width:1099px){
+  footer{padding-bottom:5.5rem}
+  .num{font-size:clamp(2.4rem,11vw,4rem)}
+  .h-chapter{font-size:clamp(2.05rem,8.2vw,3.2rem)}
+  .panel{border-radius:4px}
+  a[data-hot],button[data-hot]{min-height:48px}
+}
+/* ---------- Conversion funnel phase numerals ---------- */
+.funnel{list-style:none;margin:0;padding:0}
+.phase-no{position:absolute;top:1.4rem;right:1.5rem;font-family:'Syne',sans-serif;font-weight:800;
+  font-size:2.4rem;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(201,162,39,.3)}
 #progress{position:fixed;top:0;left:0;height:2px;width:0;z-index:70;
-  background:linear-gradient(90deg,var(--ember),var(--goldsoft));box-shadow:0 0 14px rgba(232,200,106,.7)}
+  background:linear-gradient(90deg,var(--ember),var(--goldsoft));box-shadow:0 0 14px rgba(229,195,104,.7)}
 #railnav{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:65;display:none;flex-direction:column;gap:11px}
 @media(min-width:1100px){#railnav{display:flex}}
 #railnav a{width:7px;height:7px;border-radius:999px;background:rgba(242,237,225,.2);
@@ -189,8 +247,9 @@ a.gold-link:hover{color:#fff;border-color:#fff}
 </head>
 <body class="locked">
 
-<!-- ===================== WEBGL STAGE ===================== -->
-<canvas id="webgl"></canvas>
+<!-- ===================== 2D ZEN AMBIENT STAGE ===================== -->
+<div id="biome" aria-hidden="true"></div>
+<canvas id="ambient" aria-hidden="true"></canvas>
 <div id="stage-veil"></div>
 
 <!-- ===================== GOD RAYS ===================== -->
@@ -200,6 +259,13 @@ a.gold-link:hover{color:#fff;border-color:#fff}
   <div class="ray" style="--r:18deg"></div>
   <div class="ray" style="--r:9deg"></div>
   <div class="ray" style="--r:20deg"></div>
+</div>
+
+<!-- ===================== SLIDING RAY CAUSTICS ===================== -->
+<div class="caustics" aria-hidden="true">
+  <div class="caustic"></div>
+  <div class="caustic"></div>
+  <div class="caustic"></div>
 </div>
 
 <!-- ===================== FILM GRAIN ===================== -->
@@ -212,16 +278,43 @@ a.gold-link:hover{color:#fff;border-color:#fff}
 <!-- ===================== PROGRESS + RAIL ===================== -->
 <div id="progress" aria-hidden="true"></div>
 <nav id="railnav" aria-label="Chapter navigation">
-  <a href="#ch1" data-rail="ch1" title="I. Overture"></a>
+  <a href="#ch1" data-rail="ch1" title="I. The Overture"></a>
   <a href="#ch2" data-rail="ch2" title="II. Macro Opportunity"></a>
   <a href="#ch3" data-rail="ch3" title="III. Buyer Architecture"></a>
-  <a href="#ch4" data-rail="ch4" title="IV. Editorial Engine"></a>
-  <a href="#ch5" data-rail="ch5" title="V. Distribution Engine"></a>
-  <a href="#ch6" data-rail="ch6" title="VI. Monsoon Pivot"></a>
-  <a href="#ch7" data-rail="ch7" title="VII. Founders' Club"></a>
-  <a href="#ch8" data-rail="ch8" title="VIII. National Spine"></a>
-  <a href="#ch9" data-rail="ch9" title="IX. Board Simulator"></a>
-  <a href="#ch10" data-rail="ch10" title="X. The Mandate"></a>
+  <a href="#ch4" data-rail="ch4" title="IV. Global Benchmarks"></a>
+  <a href="#ch5" data-rail="ch5" title="V. Editorial Engine"></a>
+  <a href="#ch6" data-rail="ch6" title="VI. ABM Engine"></a>
+  <a href="#ch7" data-rail="ch7" title="VII. Occasions"></a>
+  <a href="#ch8" data-rail="ch8" title="VIII. Conversion Funnel"></a>
+  <a href="#ch9" data-rail="ch9" title="IX. Distribution"></a>
+  <a href="#ch10" data-rail="ch10" title="X. Review Flywheel"></a>
+  <a href="#ch11" data-rail="ch11" title="XI. Monsoon Pivot"></a>
+  <a href="#ch12" data-rail="ch12" title="XII. Founders' Club"></a>
+  <a href="#ch13" data-rail="ch13" title="XIII. National Spine"></a>
+  <a href="#ch14" data-rail="ch14" title="XIV. Team & Budget"></a>
+  <a href="#ch15" data-rail="ch15" title="XV. Board Simulator"></a>
+  <a href="#ch16" data-rail="ch16" title="XVI. The Mandate"></a>
+</nav>
+
+<nav id="pillnav" aria-label="Chapter navigation, mobile">
+  <ol>
+    <li><a href="#ch1" data-rail="ch1"><span class="rn">I</span> The Overture</a></li>
+    <li><a href="#ch2" data-rail="ch2"><span class="rn">II</span> Macro Opportunity</a></li>
+    <li><a href="#ch3" data-rail="ch3"><span class="rn">III</span> Buyer Architecture</a></li>
+    <li><a href="#ch4" data-rail="ch4"><span class="rn">IV</span> Global Benchmarks</a></li>
+    <li><a href="#ch5" data-rail="ch5"><span class="rn">V</span> Editorial Engine</a></li>
+    <li><a href="#ch6" data-rail="ch6"><span class="rn">VI</span> ABM Engine</a></li>
+    <li><a href="#ch7" data-rail="ch7"><span class="rn">VII</span> Occasions</a></li>
+    <li><a href="#ch8" data-rail="ch8"><span class="rn">VIII</span> Conversion Funnel</a></li>
+    <li><a href="#ch9" data-rail="ch9"><span class="rn">IX</span> Distribution</a></li>
+    <li><a href="#ch10" data-rail="ch10"><span class="rn">X</span> Review Flywheel</a></li>
+    <li><a href="#ch11" data-rail="ch11"><span class="rn">XI</span> Monsoon Pivot</a></li>
+    <li><a href="#ch12" data-rail="ch12"><span class="rn">XII</span> Founders' Club</a></li>
+    <li><a href="#ch13" data-rail="ch13"><span class="rn">XIII</span> National Spine</a></li>
+    <li><a href="#ch14" data-rail="ch14"><span class="rn">XIV</span> Team &amp; Budget</a></li>
+    <li><a href="#ch15" data-rail="ch15"><span class="rn">XV</span> Board Simulator</a></li>
+    <li><a href="#ch16" data-rail="ch16"><span class="rn">XVI</span> The Mandate</a></li>
+  </ol>
 </nav>
 
 <!-- ===================== CANOPY OVERTURE ===================== -->
@@ -337,14 +430,14 @@ a.gold-link:hover{color:#fff;border-color:#fff}
   </div>
 
   <div class="ov-core">
-    <p class="eyebrow mb-6">Panchsheel Group &middot; Confidential Board Presentation</p>
+    <p class="eyebrow mb-6">Wildlife Vintage Resorts &middot; Commercial Blueprint</p>
     <h1 class="h-chapter mb-6" style="max-width:22ch;margin-inline:auto">Nature is the product. The building is restraint.</h1>
     <p class="dialogue mx-auto mb-10">Wildlife Vintage Resorts. Tadoba, 2028. Twenty keys, four sanctuaries, one commercial engine.</p>
     <button id="enter-btn" class="group inline-flex items-center gap-4 px-9 py-4 border border-[rgba(201,162,39,.5)] text-[.68rem] font-mono uppercase tracking-[.32em] text-goldsoft hover:bg-[rgba(201,162,39,.12)] transition-colors duration-500" data-hot>
       <span>Part the canopy</span>
       <span class="inline-block w-10 h-px bg-goldsoft transition-all duration-500 group-hover:w-16"></span>
     </button>
-    <p class="mt-8 font-mono text-[.56rem] tracking-[.24em] uppercase text-bonefaint">Prepared by Dhruv Sthapak &middot; Head of Marketing &amp; Sales, Candidate</p>
+    <p class="mt-8 font-mono text-[.56rem] tracking-[.24em] uppercase text-bonefaint">Dhruv Sthapak &middot; Head of Marketing &amp; Sales</p>
   </div>
 </div>
 
@@ -459,7 +552,6 @@ a.gold-link:hover{color:#fff;border-color:#fff}
 </svg>
 
 <main>
-
 <!-- ============================================================ CHAPTER I -->
 <section id="ch1" class="chapter relative min-h-screen flex items-center overflow-hidden" data-biome="teak">
   <svg class="plane hang" viewBox="0 0 1600 260" preserveAspectRatio="xMidYMin slice" style="height:22vh"><use href="#plane-hang"/></svg>
@@ -475,7 +567,7 @@ a.gold-link:hover{color:#fff;border-color:#fff}
         </div>
         <h2 class="h-chapter rv mb-10">Nature is the product. The building is restraint.</h2>
         <div class="rule w-40 mb-10 rv"></div>
-        <p class="dialogue rv mb-6">Let me speak plainly, because a board deserves plainness. Panchsheel is not opening a hotel in Tadoba. Panchsheel is opening the first node of a national luxury conservation brand, and the node happens to have twenty keys.</p>
+        <p class="dialogue rv mb-6">Let me speak plainly, because a board deserves plainness. We are not opening a hotel in Tadoba. We are opening the first node of a national luxury conservation brand, and the node happens to have twenty keys.</p>
         <p class="dialogue rv mb-6">That distinction decides every commercial choice that follows. A hotel is sold. A sanctuary is <strong>acquired</strong>. At ₹75,000 and above per night, the guest is not comparing us against a rate grid. They are asking a smaller and far harder question: who else will be in the forest that week, and who is taking me into it.</p>
         <p class="dialogue rv mb-10">So we build the answer before we build the lobby. Two years of relationship capital, laid down while the basalt is still being cut.</p>
         <div class="rv flex flex-wrap gap-3">
@@ -665,12 +757,94 @@ a.gold-link:hover{color:#fff;border-color:#fff}
 </section>
 
 <!-- ============================================================ CHAPTER IV -->
-<section id="ch4" class="chapter relative py-32 lg:py-44 overflow-hidden" data-biome="mangrove">
+<section id="ch4" class="chapter relative py-32 lg:py-44 overflow-hidden" data-biome="savannah">
   <div class="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
     <div class="rv flex items-center gap-5 mb-8">
       <span class="num">IV</span>
       <div>
         <p class="eyebrow">Chapter Four</p>
+        <p class="font-mono text-[.6rem] tracking-[.22em] uppercase text-bonefaint mt-2">Global Benchmarks &amp; Structural Playbooks</p>
+      </div>
+    </div>
+    <h2 class="h-chapter rv mb-10 max-w-[22ch]">The best operators refuse volume on principle.</h2>
+    <div class="rule w-40 mb-12 rv"></div>
+
+    <div class="grid lg:grid-cols-12 gap-14 mb-20">
+      <div class="lg:col-span-7">
+        <p class="dialogue rv mb-6">Before I propose anything, let me show you what the five best operators in this category actually do, because their playbooks are more consistent than the industry admits.</p>
+        <p class="dialogue rv mb-6">Every one of them made the same structural decision early: <strong>they capped supply and refused volume.</strong> Not as positioning. As an operating constraint that makes the rate defensible. You cannot discount what you have already promised not to sell.</p>
+        <p class="dialogue rv mb-10">And each one found a different mechanism to make scarcity feel like generosity rather than exclusion. That mechanism is what we have to design, and Chapter Twelve is my answer to it.</p>
+        <div class="rv flex flex-wrap gap-3">
+          <span class="src">Source: Horwath HTL Safari Benchmark</span>
+          <span class="src">Source: WVR Commercial Architecture</span>
+        </div>
+      </div>
+      <div class="lg:col-span-5">
+        <div class="panel p-8 rv h-full" data-hot>
+          <p class="eyebrow mb-6">The Common Structure</p>
+          <ul class="space-y-5">
+            <li class="flex gap-4"><span class="font-mono text-[.6rem] text-gold pt-1">01</span><p class="dialogue text-[.92rem]">Hard allocation caps. Inventory is withheld from the market on purpose, permanently.</p></li>
+            <li class="flex gap-4"><span class="font-mono text-[.6rem] text-gold pt-1">02</span><p class="dialogue text-[.92rem]">A conservation levy or contribution folded into the rate, so the price carries a moral argument.</p></li>
+            <li class="flex gap-4"><span class="font-mono text-[.6rem] text-gold pt-1">03</span><p class="dialogue text-[.92rem]">Third-party accreditation doing the trust work that advertising cannot.</p></li>
+            <li class="flex gap-4"><span class="font-mono text-[.6rem] text-gold pt-1">04</span><p class="dialogue text-[.92rem]">A named human being, guide or host, as the reason for the second visit.</p></li>
+            <li class="flex gap-4"><span class="font-mono text-[.6rem] text-gold pt-1">05</span><p class="dialogue text-[.92rem]">Zero public discounting, defended through every soft season without exception.</p></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-6 mb-8">
+      <div class="panel p-8 rv" data-hot>
+        <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-6">SABI SAND &middot; SERENGETI</p>
+        <h3 class="font-display text-lg uppercase tracking-tight mb-4">Singita</h3>
+        <p class="dialogue text-[.9rem] mb-5">Runs a hundred-year conservation covenant over the land and prices a levy into every night. Allocation caps keep guest density per hectare deliberately uncommercial, which is precisely what the rate is buying.</p>
+        <p class="font-mono text-[.58rem] tracking-[.16em] uppercase text-bonefaint mb-2">Take for WVR</p>
+        <p class="dialogue text-[.88rem]">Fold a Tadoba corridor conservation levy into the published rate from night one. It is not a surcharge if it was never separate.</p>
+      </div>
+      <div class="panel p-8 rv" data-hot>
+        <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-6">JAWAI &middot; SHER BAGH</p>
+        <h3 class="font-display text-lg uppercase tracking-tight mb-4">SUJÁN</h3>
+        <p class="dialogue text-[.9rem] mb-5">The closest structural analogue to us, and the proof this works in India. Relais &amp; Châteaux accreditation, absolute discount discipline through the Rajasthan low season, and conservation work with local herding communities told plainly rather than dramatised.</p>
+        <p class="font-mono text-[.58rem] tracking-[.16em] uppercase text-bonefaint mb-2">Take for WVR</p>
+        <p class="dialogue text-[.88rem]">Relais &amp; Châteaux candidacy opened in 2026, not 2028. The accreditation clock is long and it gates the consortia tier.</p>
+      </div>
+      <div class="panel p-8 rv" data-hot>
+        <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-6">RANTHAMBORE</p>
+        <h3 class="font-display text-lg uppercase tracking-tight mb-4">Aman-i-Khás</h3>
+        <p class="dialogue text-[.9rem] mb-5">Ten tents. That is the entire property. The Aman loyalty flywheel is the strongest in luxury hospitality because guests collect properties across a brand rather than nights within one, and the minimal operational footprint keeps the margin intact at tiny scale.</p>
+        <p class="font-mono text-[.58rem] tracking-[.16em] uppercase text-bonefaint mb-2">Take for WVR</p>
+        <p class="dialogue text-[.88rem]">The four-sanctuary spine is our collection mechanic. A patron who has stayed at three of four will book the fourth unprompted.</p>
+      </div>
+      <div class="panel p-8 rv" data-hot>
+        <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-6">CENTRAL INDIA CIRCUIT</p>
+        <h3 class="font-display text-lg uppercase tracking-tight mb-4">Taj Safaris with &amp;Beyond</h3>
+        <p class="dialogue text-[.9rem] mb-5">The strength is the circuit: a contracted multi-park itinerary that foreign inbound agents can sell as one product. The weakness is corporate standardisation. Chain systems, chain loyalty redemptions and a rate architecture inherited from city hotels blunt the premium the lodges themselves deserve.</p>
+        <p class="font-mono text-[.58rem] tracking-[.16em] uppercase text-bonefaint mb-2">Take for WVR</p>
+        <p class="dialogue text-[.88rem]">Build the circuit, refuse the chain systems. Group spine for contracts and data, full autonomy on rate and guest experience.</p>
+      </div>
+      <div class="panel p-8 rv" data-hot>
+        <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-6">MALDIVES &middot; THAILAND</p>
+        <h3 class="font-display text-lg uppercase tracking-tight mb-4">Soneva</h3>
+        <p class="dialogue text-[.9rem] mb-5">Outside our category and the most instructive of the five on lifetime value. Barefoot wellness, visible environmental stewardship and long stays produce a guest who returns for a fortnight rather than a weekend, which changes the entire economics of acquisition.</p>
+        <p class="font-mono text-[.58rem] tracking-[.16em] uppercase text-bonefaint mb-2">Take for WVR</p>
+        <p class="dialogue text-[.88rem]">The monsoon wellness residency in Chapter Eleven is this lesson applied to a forest that closes its gates for 92 days.</p>
+      </div>
+      <div class="panel p-8 rv flex flex-col justify-center" data-hot>
+        <p class="pull mb-6">Not one of them competes on price. Every one of them competes on what they refuse to sell.</p>
+        <span class="src">Source: Horwath HTL Safari Benchmark</span>
+      </div>
+    </div>
+  </div>
+  <svg class="plane mid" data-par="0.16" viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice" style="height:18vh;opacity:.5"><use href="#plane-mid"/></svg>
+</section>
+
+<!-- ============================================================ CHAPTER V -->
+<section id="ch5" class="chapter relative py-32 lg:py-44 overflow-hidden" data-biome="mangrove">
+  <div class="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
+    <div class="rv flex items-center gap-5 mb-8">
+      <span class="num">V</span>
+      <div>
+        <p class="eyebrow">Chapter Five</p>
         <p class="font-mono text-[.6rem] tracking-[.22em] uppercase text-bonefaint mt-2">The Pre-Opening Marketing &amp; Editorial Engine</p>
       </div>
     </div>
@@ -747,13 +921,381 @@ a.gold-link:hover{color:#fff;border-color:#fff}
   <svg class="plane fore" viewBox="0 0 1600 260" preserveAspectRatio="xMidYMax slice" style="height:14vh;opacity:.7"><use href="#plane-fore"/></svg>
 </section>
 
-<!-- ============================================================ CHAPTER V -->
-<section id="ch5" class="chapter relative py-32 lg:py-44 overflow-hidden" data-biome="savannah">
+<!-- ============================================================ CHAPTER VI -->
+<section id="ch6" class="chapter relative py-32 lg:py-44 overflow-hidden" data-biome="teak">
+  <svg class="plane hang" data-par="-0.12" viewBox="0 0 1600 260" preserveAspectRatio="xMidYMin slice" style="height:15vh;opacity:.55"><use href="#plane-hang"/></svg>
   <div class="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
     <div class="rv flex items-center gap-5 mb-8">
-      <span class="num">V</span>
+      <span class="num">VI</span>
       <div>
-        <p class="eyebrow">Chapter Five</p>
+        <p class="eyebrow">Chapter Six</p>
+        <p class="font-mono text-[.6rem] tracking-[.22em] uppercase text-bonefaint mt-2">The LinkedIn B2B Account-Based Engine</p>
+      </div>
+    </div>
+    <h2 class="h-chapter rv mb-10 max-w-[22ch]">Two thousand five hundred gatekeepers, named individually.</h2>
+    <div class="rule w-40 mb-12 rv"></div>
+
+    <div class="grid lg:grid-cols-12 gap-14 mb-16">
+      <div class="lg:col-span-7">
+        <p class="dialogue rv mb-6">Chapter Three established who actually decides. This is how we reach them, and it is not a campaign. It is an account list.</p>
+        <p class="dialogue rv mb-6">The entire addressable gatekeeper universe in our three core cities is roughly <strong>2,500 verified individuals</strong>: chiefs of staff, family office managing directors, private client partners, and the EAs who hold the calendars. That is a list one person can build by hand, verify by name, and work personally across eighteen months.</p>
+        <p class="dialogue rv mb-6">No paid social. No lead magnets. The account-based motion is executive thought leadership published under a named human at WVR, followed by a personal connection request that references something specific and true about the recipient's world.</p>
+        <p class="dialogue rv mb-10">By the time the property opens, the goal is simple and measurable: every one of those 2,500 people knows the name Wildlife Vintage Resorts, and several hundred of them have already had a conversation with us.</p>
+        <div class="rv flex flex-wrap gap-3">
+          <span class="src">Source: Bain &amp; Co. UHNW Study</span>
+          <span class="src">Source: WVR Commercial Architecture</span>
+        </div>
+      </div>
+      <div class="lg:col-span-5">
+        <div class="panel p-8 rv h-full" data-hot>
+          <p class="eyebrow mb-8">The Verified Account List</p>
+          <div class="space-y-7">
+            <div>
+              <div class="flex justify-between items-baseline mb-2">
+                <span class="font-display text-sm uppercase tracking-tight">Mumbai</span>
+                <span class="font-mono text-xs text-goldsoft">~1,000</span>
+              </div>
+              <div class="h-[3px] bg-[rgba(255,255,255,.07)]"><div class="h-full bg-goldsoft bar" data-w="40"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between items-baseline mb-2">
+                <span class="font-display text-sm uppercase tracking-tight">Delhi NCR</span>
+                <span class="font-mono text-xs text-goldsoft">~800</span>
+              </div>
+              <div class="h-[3px] bg-[rgba(255,255,255,.07)]"><div class="h-full bg-goldsoft bar" data-w="32"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between items-baseline mb-2">
+                <span class="font-display text-sm uppercase tracking-tight">Bengaluru</span>
+                <span class="font-mono text-xs text-goldsoft">~700</span>
+              </div>
+              <div class="h-[3px] bg-[rgba(255,255,255,.07)]"><div class="h-full bg-goldsoft bar" data-w="28"></div></div>
+            </div>
+          </div>
+          <div class="rule w-full my-8"></div>
+          <p class="stat">2,500</p>
+          <p class="font-mono text-[.58rem] tracking-[.18em] uppercase text-bonefaint mt-2">Verified gatekeepers, tagged in CRM by segment</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="eyebrow mb-8 rv">The Four Segments</p>
+    <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-6 mb-8">
+      <div class="panel p-7 rv" data-hot>
+        <i data-lucide="briefcase" class="w-5 h-5 text-goldsoft mb-5"></i>
+        <h3 class="font-display text-base uppercase tracking-tight mb-3">Chiefs of Staff</h3>
+        <p class="dialogue text-[.88rem]">Reached with operational proof: transfer logistics, connectivity, medical cover, dietary handling. Content that removes their risk.</p>
+      </div>
+      <div class="panel p-7 rv" data-hot>
+        <i data-lucide="landmark" class="w-5 h-5 text-goldsoft mb-5"></i>
+        <h3 class="font-display text-base uppercase tracking-tight mb-3">Family Office MDs</h3>
+        <p class="dialogue text-[.88rem]">Reached with buyout economics and discretion protocols. They are buying a venue for a milestone, not a room.</p>
+      </div>
+      <div class="panel p-7 rv" data-hot>
+        <i data-lucide="users" class="w-5 h-5 text-goldsoft mb-5"></i>
+        <h3 class="font-display text-base uppercase tracking-tight mb-3">PE and VC Partners</h3>
+        <p class="dialogue text-[.88rem]">Reached with the offsite case: twenty keys, full privacy, no other guests, and a reason the partners will actually attend.</p>
+      </div>
+      <div class="panel p-7 rv" data-hot>
+        <i data-lucide="compass" class="w-5 h-5 text-goldsoft mb-5"></i>
+        <h3 class="font-display text-base uppercase tracking-tight mb-3">Luxury Travel Advisors</h3>
+        <p class="dialogue text-[.88rem]">Reached with inspection access and commercial terms. They need to know the commission, the amenity and the response time.</p>
+      </div>
+    </div>
+
+    <div class="panel p-8 lg:p-10 rv" data-hot>
+      <p class="eyebrow mb-8">Publishing Cadence, 2026 to 2027</p>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div>
+          <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-4">WEEKLY</p>
+          <p class="dialogue text-[.9rem]">One executive post on the commercial and conservation reality of building in a tiger landscape. Written in the first person, never ghost-written by an agency, never a listicle.</p>
+        </div>
+        <div>
+          <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-4">MONTHLY</p>
+          <p class="dialogue text-[.9rem]">A long-form field dispatch with camera-trap material from Pillar I, sent as a LinkedIn newsletter and mirrored to the opt-in email list.</p>
+        </div>
+        <div>
+          <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-4">QUARTERLY</p>
+          <p class="dialogue text-[.9rem]">Fifteen-seat tasting dinners in Mumbai and Delhi, invitations issued personally from the engagement data rather than from a list purchase.</p>
+        </div>
+      </div>
+      <div class="rule w-full my-8"></div>
+      <p class="dialogue text-[.92rem]"><strong>The only metric that counts.</strong> Not impressions, not follower growth, not engagement rate. A named individual, tagged by segment and city, who has replied to us at least once. Everything else is decoration.</p>
+      <div class="mt-8"><span class="src">Source: WVR Commercial Architecture</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ CHAPTER VII -->
+<section id="ch7" class="chapter relative py-32 lg:py-44 overflow-hidden" data-biome="savannah">
+  <div class="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
+    <div class="rv flex items-center gap-5 mb-8">
+      <span class="num">VII</span>
+      <div>
+        <p class="eyebrow">Chapter Seven</p>
+        <p class="font-mono text-[.6rem] tracking-[.22em] uppercase text-bonefaint mt-2">Occasions, Honeymoons &amp; Milestone Capture</p>
+      </div>
+    </div>
+    <h2 class="h-chapter rv mb-10 max-w-[22ch]">Milestones are decided nine months in advance.</h2>
+    <div class="rule w-40 mb-12 rv"></div>
+
+    <div class="grid lg:grid-cols-12 gap-14 mb-20">
+      <div class="lg:col-span-7">
+        <p class="dialogue rv mb-6">The highest-yield nights we will ever sell are not holidays. They are occasions, and an occasion has a booking window measured in months.</p>
+        <p class="dialogue rv mb-6">A couple choosing a honeymoon commits six to nine months out. A family planning a fiftieth commits nine to twelve. By the time either of them searches for a lodge, the decision has already been shaped by a jeweller, a couturier, a private banker or a chief of staff.</p>
+        <p class="dialogue rv mb-6">So we do not wait at the bottom of the funnel with a rate. We sit upstream, inside the alliances where the occasion is first spoken about out loud, and we nurture the lead across the entire window with material that costs us nothing to make because the forest makes it for us.</p>
+        <p class="dialogue rv mb-10">Three occasion types, three lead sources, three nurture cadences. Every one converts at full published ADR.</p>
+        <div class="rv flex flex-wrap gap-3">
+          <span class="src">Source: WVR Commercial Architecture</span>
+          <span class="src">Source: Bain &amp; Co. UHNW Study</span>
+        </div>
+      </div>
+      <div class="lg:col-span-5">
+        <div class="panel p-8 rv h-full" data-hot>
+          <p class="eyebrow mb-8">Why Occasions Outperform</p>
+          <div class="space-y-6">
+            <div class="flex justify-between items-baseline gap-4 pb-4 border-b border-[rgba(255,255,255,.06)]">
+              <span class="font-display text-sm uppercase tracking-tight">Booking window</span>
+              <span class="font-mono text-sm text-goldsoft">6 to 12 months</span>
+            </div>
+            <div class="flex justify-between items-baseline gap-4 pb-4 border-b border-[rgba(255,255,255,.06)]">
+              <span class="font-display text-sm uppercase tracking-tight">Price sensitivity</span>
+              <span class="font-mono text-sm text-goldsoft">Near zero</span>
+            </div>
+            <div class="flex justify-between items-baseline gap-4 pb-4 border-b border-[rgba(255,255,255,.06)]">
+              <span class="font-display text-sm uppercase tracking-tight">Suites per booking</span>
+              <span class="font-mono text-sm text-goldsoft">1 to 20</span>
+            </div>
+            <div class="flex justify-between items-baseline gap-4 pb-4 border-b border-[rgba(255,255,255,.06)]">
+              <span class="font-display text-sm uppercase tracking-tight">Cancellation risk</span>
+              <span class="font-mono text-sm text-goldsoft">Lowest of any segment</span>
+            </div>
+            <div class="flex justify-between items-baseline gap-4">
+              <span class="font-display text-sm uppercase tracking-tight">Discount required</span>
+              <span class="font-mono text-sm text-goldsoft">None</span>
+            </div>
+          </div>
+          <div class="rule w-full my-8"></div>
+          <p class="dialogue text-[.9rem]">A date that cannot move is worth more than a guest who can. The occasion sets the date. We only have to be the place.</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="eyebrow mb-8 rv">Three Occasion Funnels</p>
+    <div class="space-y-6">
+
+      <!-- Honeymoons -->
+      <div class="panel p-8 lg:p-10 rv" data-hot>
+        <div class="flex flex-wrap items-start justify-between gap-6 mb-8">
+          <div class="flex gap-5">
+            <i data-lucide="heart" class="w-6 h-6 text-goldsoft mt-1 shrink-0"></i>
+            <div>
+              <h3 class="font-display text-xl uppercase tracking-tight mb-2">Honeymoons &amp; Private Proposals</h3>
+              <p class="font-mono text-[.58rem] tracking-[.18em] uppercase text-bonefaint">Booking window &middot; 6 to 9 months</p>
+            </div>
+          </div>
+          <span class="src">Source: WVR Commercial Architecture</span>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div>
+            <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-4">LEAD CAPTURE</p>
+            <p class="dialogue text-[.9rem]">Personal shopping desks at the luxury bridal couturiers, bespoke wedding registry platforms, and high jewellery boutiques. The people who meet the couple first, months before any hotel does.</p>
+          </div>
+          <div>
+            <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-4">NURTURE CADENCE</p>
+            <ul class="space-y-3">
+              <li class="flex gap-3"><span class="font-mono text-[.58rem] text-goldsoft pt-1 shrink-0">T-6</span><p class="dialogue text-[.88rem]">Private sanctuary proposal visualiser, built for their specific dates and villa.</p></li>
+              <li class="flex gap-3"><span class="font-mono text-[.58rem] text-goldsoft pt-1 shrink-0">T-3</span><p class="dialogue text-[.88rem]">Stargazing bush dinner tasting menu, plus a personal video introduction from their assigned master naturalist.</p></li>
+              <li class="flex gap-3"><span class="font-mono text-[.58rem] text-goldsoft pt-1 shrink-0">T-1</span><p class="dialogue text-[.88rem]">Encrypted itinerary briefing covering private airstrip transfer and on-property privacy protocol.</p></li>
+            </ul>
+          </div>
+          <div>
+            <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-4">CONVERSION TRIGGER</p>
+            <p class="dialogue text-[.9rem]">A guaranteed hold on a private plunge pool villa, with celebratory inclusions built in. At full published ADR. The value is added, never subtracted.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Anniversaries -->
+      <div class="panel p-8 lg:p-10 rv" data-hot>
+        <div class="flex flex-wrap items-start justify-between gap-6 mb-8">
+          <div class="flex gap-5">
+            <i data-lucide="gem" class="w-6 h-6 text-goldsoft mt-1 shrink-0"></i>
+            <div>
+              <h3 class="font-display text-xl uppercase tracking-tight mb-2">Milestone Anniversaries &amp; Vow Renewals</h3>
+              <p class="font-mono text-[.58rem] tracking-[.18em] uppercase text-bonefaint">10th, 25th, 50th &middot; Booking window 9 to 12 months</p>
+            </div>
+          </div>
+          <span class="src">Source: Bain &amp; Co. UHNW Study</span>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div>
+            <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-4">LEAD CAPTURE</p>
+            <p class="dialogue text-[.9rem]">Private wealth relationship desks and family office managers, alongside fine horology and luxury boutique registries. A relationship manager knows a twenty-fifth anniversary is coming a year before the couple books anything.</p>
+          </div>
+          <div>
+            <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-4">NURTURE CADENCE</p>
+            <ul class="space-y-3">
+              <li class="flex gap-3"><span class="font-mono text-[.58rem] text-goldsoft pt-1 shrink-0">T-9</span><p class="dialogue text-[.88rem]">A personal letter from the general manager. Written, signed, posted. Not an email campaign.</p></li>
+              <li class="flex gap-3"><span class="font-mono text-[.58rem] text-goldsoft pt-1 shrink-0">T-4</span><p class="dialogue text-[.88rem]">A tailored multi-course forest dining preview set under the ancient mahua trees, designed around their party size.</p></li>
+              <li class="flex gap-3"><span class="font-mono text-[.58rem] text-goldsoft pt-1 shrink-0">T-1</span><p class="dialogue text-[.88rem]">Family logistics brief: arrival windows, accessibility, and the naturalist assigned to each vehicle.</p></li>
+            </ul>
+          </div>
+          <div>
+            <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-4">CONVERSION TRIGGER</p>
+            <p class="dialogue text-[.9rem]">An exclusive multi-suite wing held for immediate family, with a dedicated private safari vehicle and a senior tracker for the duration of the stay.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Buyouts -->
+      <div class="panel p-8 lg:p-10 rv" data-hot>
+        <div class="flex flex-wrap items-start justify-between gap-6 mb-8">
+          <div class="flex gap-5">
+            <i data-lucide="key-round" class="w-6 h-6 text-goldsoft mt-1 shrink-0"></i>
+            <div>
+              <h3 class="font-display text-xl uppercase tracking-tight mb-2">Milestone Birthdays &amp; Full Sanctuary Buyouts</h3>
+              <p class="font-mono text-[.58rem] tracking-[.18em] uppercase text-bonefaint">40th, 50th, 60th &middot; 20 keys &middot; Booking window 9 to 12 months</p>
+            </div>
+          </div>
+          <span class="src">Source: WVR Commercial Architecture</span>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div>
+            <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-4">LEAD CAPTURE</p>
+            <p class="dialogue text-[.9rem]">Family office estate managers, chiefs of staff to industrialists across Mumbai, Delhi NCR and Bengaluru, and private aviation charter brokers who know the date before the guest list does.</p>
+          </div>
+          <div>
+            <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-4">NURTURE CADENCE</p>
+            <ul class="space-y-3">
+              <li class="flex gap-3"><span class="font-mono text-[.58rem] text-goldsoft pt-1 shrink-0">T-9</span><p class="dialogue text-[.88rem]">An interactive sanctuary layout walkthrough showing multi-generational comfort: accessible suites for elderly guests, junior naturalist tracking for children, bespoke dietary handling.</p></li>
+              <li class="flex gap-3"><span class="font-mono text-[.58rem] text-goldsoft pt-1 shrink-0">T-5</span><p class="dialogue text-[.88rem]">Theme event design session with the executive chef and the head naturalist, held at the client's own office.</p></li>
+              <li class="flex gap-3"><span class="font-mono text-[.58rem] text-goldsoft pt-1 shrink-0">T-2</span><p class="dialogue text-[.88rem]">Charter coordination, arrival choreography and the full privacy protocol, signed off by the chief of staff.</p></li>
+            </ul>
+          </div>
+          <div>
+            <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-4">CONVERSION TRIGGER</p>
+            <p class="dialogue text-[.9rem]">A total property closure guarantee. Zero outside guests, multi-night theme programming, and zero OTA commission on a single rupee of it.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <svg class="plane mid" data-par="0.16" viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice" style="height:16vh;opacity:.45"><use href="#plane-mid"/></svg>
+</section>
+
+<!-- ============================================================ CHAPTER VIII -->
+<section id="ch8" class="chapter relative py-32 lg:py-44 overflow-hidden" data-biome="teak">
+  <svg class="plane hang" data-par="-0.12" viewBox="0 0 1600 260" preserveAspectRatio="xMidYMin slice" style="height:15vh;opacity:.5"><use href="#plane-hang"/></svg>
+  <div class="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
+    <div class="rv flex items-center gap-5 mb-8">
+      <span class="num">VIII</span>
+      <div>
+        <p class="eyebrow">Chapter Eight</p>
+        <p class="font-mono text-[.6rem] tracking-[.22em] uppercase text-bonefaint mt-2">The End-to-End Commercial Conversion Funnel</p>
+      </div>
+    </div>
+    <h2 class="h-chapter rv mb-10 max-w-[22ch]">Six phases from first signal to referral.</h2>
+    <div class="rule w-40 mb-12 rv"></div>
+
+    <div class="grid lg:grid-cols-12 gap-14 mb-16">
+      <div class="lg:col-span-7">
+        <p class="dialogue rv mb-6">Everything in the last four chapters has to become one operating sequence, or it stays a collection of good intentions.</p>
+        <p class="dialogue rv mb-6">Here is the whole lifecycle, from the moment a signal appears to the moment that guest hands us the next one. Six phases. Each has an owner, a trigger and a standard.</p>
+        <p class="dialogue rv mb-10">At this tier, speed is proof of competence. Phase two is the one that wins or loses us more business than any other, and it is entirely within our control.</p>
+        <div class="rv flex flex-wrap gap-3">
+          <span class="src">Source: WVR Commercial Architecture</span>
+          <span class="src">Source: SiteMinder Global Hotel Audit</span>
+        </div>
+      </div>
+      <div class="lg:col-span-5">
+        <div class="panel p-8 rv h-full" data-hot>
+          <p class="eyebrow mb-8">The Standards That Hold It Together</p>
+          <div class="space-y-6">
+            <div class="flex justify-between items-baseline gap-4 pb-4 border-b border-[rgba(255,255,255,.06)]">
+              <span class="font-display text-sm uppercase tracking-tight">First response</span>
+              <span class="font-mono text-sm text-goldsoft">&lt; 30 minutes</span>
+            </div>
+            <div class="flex justify-between items-baseline gap-4 pb-4 border-b border-[rgba(255,255,255,.06)]">
+              <span class="font-display text-sm uppercase tracking-tight">Nurture pressure</span>
+              <span class="font-mono text-sm text-goldsoft">Zero promotional</span>
+            </div>
+            <div class="flex justify-between items-baseline gap-4 pb-4 border-b border-[rgba(255,255,255,.06)]">
+              <span class="font-display text-sm uppercase tracking-tight">Rate at closure</span>
+              <span class="font-mono text-sm text-goldsoft">100% integrity lock</span>
+            </div>
+            <div class="flex justify-between items-baseline gap-4 pb-4 border-b border-[rgba(255,255,255,.06)]">
+              <span class="font-display text-sm uppercase tracking-tight">Review request</span>
+              <span class="font-mono text-sm text-goldsoft">At peak emotion</span>
+            </div>
+            <div class="flex justify-between items-baseline gap-4">
+              <span class="font-display text-sm uppercase tracking-tight">Referral cost</span>
+              <span class="font-mono text-sm" style="color:var(--aurora)">0% CAC</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <ol class="funnel grid md:grid-cols-2 xl:grid-cols-3 gap-6">
+      <li class="panel p-8 rv relative" data-hot>
+        <span class="phase-no">01</span>
+        <i data-lucide="radar" class="w-6 h-6 text-goldsoft mb-5"></i>
+        <h3 class="font-display text-lg uppercase tracking-tight mb-4">Signal Detection</h3>
+        <p class="dialogue text-[.9rem] mb-5">Intent enriched from three sources at once: private wealth desks, bridal and jewellery alliances, and the LinkedIn account list. An engagement, a milestone year, a board offsite budget approved.</p>
+        <p class="font-mono text-[.56rem] tracking-[.16em] uppercase text-bonefaint">Owner: Head of Marketing &amp; Sales</p>
+      </li>
+      <li class="panel p-8 rv relative" data-hot>
+        <span class="phase-no">02</span>
+        <i data-lucide="timer" class="w-6 h-6 text-goldsoft mb-5"></i>
+        <h3 class="font-display text-lg uppercase tracking-tight mb-4">First Touch, Under 30 Minutes</h3>
+        <p class="dialogue text-[.9rem] mb-5">Every qualified lead and every curator receives a personalised video walkthrough and an interactive itinerary inside thirty minutes, addressed by name. Not a brochure. Not an auto-responder.</p>
+        <p class="font-mono text-[.56rem] tracking-[.16em] uppercase text-bonefaint">Owner: VIP Reservations Specialist</p>
+      </li>
+      <li class="panel p-8 rv relative" data-hot>
+        <span class="phase-no">03</span>
+        <i data-lucide="video" class="w-6 h-6 text-goldsoft mb-5"></i>
+        <h3 class="font-display text-lg uppercase tracking-tight mb-4">Wilderness Nurture, T-6 to T-1</h3>
+        <p class="dialogue text-[.9rem] mb-5">Camera-trap dispatches of the resident tiger lineages, naturalist profiles, seasonal field notes. Value-led touchpoints across the whole booking window with zero promotional pressure and no rate mentioned once.</p>
+        <p class="font-mono text-[.56rem] tracking-[.16em] uppercase text-bonefaint">Owner: Naturalist Content &amp; CRM Lead</p>
+      </li>
+      <li class="panel p-8 rv relative" data-hot>
+        <span class="phase-no">04</span>
+        <i data-lucide="lock" class="w-6 h-6 text-goldsoft mb-5"></i>
+        <h3 class="font-display text-lg uppercase tracking-tight mb-4">Closure &amp; Conversion</h3>
+        <p class="dialogue text-[.9rem] mb-5">Rate integrity locked at 100 percent of published. Deposit secured through the owned portal or the consortia partner. No negotiation, no seasonal exception, no quiet side letter.</p>
+        <p class="font-mono text-[.56rem] tracking-[.16em] uppercase text-bonefaint">Owner: Head of Marketing &amp; Sales</p>
+      </li>
+      <li class="panel p-8 rv relative" data-hot>
+        <span class="phase-no">05</span>
+        <i data-lucide="binoculars" class="w-6 h-6 text-goldsoft mb-5"></i>
+        <h3 class="font-display text-lg uppercase tracking-tight mb-4">On-Ground Immersion</h3>
+        <p class="dialogue text-[.9rem] mb-5">Master naturalist paired to the guest before arrival, private electric safari vehicle, restorative Ayurvedic dining. This is the phase that produces every review and every referral that follows.</p>
+        <p class="font-mono text-[.56rem] tracking-[.16em] uppercase text-bonefaint">Owner: Lodge operations</p>
+      </li>
+      <li class="panel p-8 rv relative" data-hot>
+        <span class="phase-no">06</span>
+        <i data-lucide="repeat" class="w-6 h-6 text-goldsoft mb-5"></i>
+        <h3 class="font-display text-lg uppercase tracking-tight mb-4">Retention &amp; Referral Loop</h3>
+        <p class="dialogue text-[.9rem] mb-5">Private photo album delivered for the review, anniversary dispatches on their own tiger's territory, and the annual Sanctuary Privilege Pass issued to charter members. The loop closes and starts again.</p>
+        <p class="font-mono text-[.56rem] tracking-[.16em] uppercase text-bonefaint">Owner: Naturalist Content &amp; CRM Lead</p>
+      </li>
+    </ol>
+
+    <div class="panel p-10 lg:p-14 rv mt-8" data-hot>
+      <p class="pull max-w-[44ch]">Phase six is not the end of the funnel. It is the cheapest entry point into phase one, and it only exists if phase five was real.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ CHAPTER IX -->
+<section id="ch9" class="chapter relative py-32 lg:py-44 overflow-hidden" data-biome="savannah">
+  <div class="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
+    <div class="rv flex items-center gap-5 mb-8">
+      <span class="num">IX</span>
+      <div>
+        <p class="eyebrow">Chapter Nine</p>
         <p class="font-mono text-[.6rem] tracking-[.22em] uppercase text-bonefaint mt-2">The Sales Distribution Engine &amp; Rate Parity</p>
       </div>
     </div>
@@ -780,7 +1322,7 @@ a.gold-link:hover{color:#fff;border-color:#fff}
           <p class="font-mono text-[.58rem] tracking-[.18em] uppercase text-bonefaint mt-3">Bespoke proposal SLA</p>
         </div>
         <div class="panel p-7 rv" data-hot>
-          <p class="stat">30%</p>
+          <p class="stat">35%</p>
           <p class="font-mono text-[.58rem] tracking-[.18em] uppercase text-bonefaint mt-3">Direct mix, zero commission</p>
         </div>
         <div class="panel p-7 rv" data-hot>
@@ -802,37 +1344,37 @@ a.gold-link:hover{color:#fff;border-color:#fff}
           <tr>
             <td class="figure">01</td>
             <td class="tier">Direct &amp; Founders' Club</td>
-            <td class="figure">30%</td>
+            <td class="figure">35%</td>
             <td class="figure">0%</td>
-            <td>Owned web, direct enquiry and high-trust personal relationships. The margin floor of the business and the only tier that compounds without cost.</td>
+            <td>Owned web engine, private waitlists and the 50 charter patrons. The margin floor of the business and the only tier that compounds without cost.</td>
           </tr>
           <tr>
             <td class="figure">02</td>
             <td class="tier">Luxury Consortia</td>
             <td class="figure">25%</td>
             <td class="figure">10 to 12%</td>
-            <td>Virtuoso, Relais &amp; Châteaux, Amex Fine Hotels &amp; Resorts. Buys us third-party validation at the exact moment a curator is deciding between us and an African camp.</td>
+            <td>Virtuoso, Relais &amp; Châteaux, Amex Fine Hotels + Resorts. Buys third-party validation at the exact moment a curator is deciding between us and an African camp.</td>
           </tr>
           <tr>
             <td class="figure">03</td>
             <td class="tier">Inbound Safari DMCs</td>
-            <td class="figure">25%</td>
+            <td class="figure">20%</td>
             <td class="figure">15 to 18%</td>
-            <td>Abercrombie &amp; Kent, Micato, Cox &amp; Kings. Long-lead contracted allocations that fill peak season nine to twelve months out and carry the foreign-inbound guest.</td>
+            <td>Abercrombie &amp; Kent, Micato Safaris, Cox &amp; Kings. Long-lead series allocations that fill peak season nine to twelve months out and carry the foreign inbound guest.</td>
           </tr>
           <tr>
             <td class="figure">04</td>
-            <td class="tier">Family Office Buyouts</td>
-            <td class="figure">12%</td>
-            <td class="figure">0 to 5%</td>
-            <td>Midweek buffer and full-lodge takeovers. The highest yield per night in the entire mix and the cleanest way to protect soft Tuesday to Thursday inventory.</td>
+            <td class="tier">Domestic Luxe OTAs</td>
+            <td class="figure">10%</td>
+            <td class="figure">18 to 20%</td>
+            <td>MakeMyTrip Luxe, MMT Black concierge desks and Booking.com Reserve. Strictly inventory-fenced to midweek and monsoon buffer-zone allocations. Core suites are barred permanently. A visibility tool, not a revenue channel.</td>
           </tr>
           <tr>
             <td class="figure">05</td>
-            <td class="tier">Fenced OTAs</td>
-            <td class="figure">8%</td>
-            <td class="figure">18 to 22%</td>
-            <td>Capped strictly to buffer-zone inventory during off-peak windows. Core suites are barred from these platforms permanently. Visibility tool, not a revenue channel.</td>
+            <td class="tier">Family Office &amp; C-Suite Buyouts</td>
+            <td class="figure">10%</td>
+            <td class="figure">0 to 5%</td>
+            <td>Multi-night twenty-key buyouts for private equity and venture retreats and milestone events. The highest yield per night in the entire mix and the cleanest way to protect soft midweek inventory.</td>
           </tr>
         </tbody>
       </table>
@@ -857,14 +1399,100 @@ a.gold-link:hover{color:#fff;border-color:#fff}
   </div>
 </section>
 
-<!-- ============================================================ CHAPTER VI -->
-<section id="ch6" class="chapter relative py-32 lg:py-44 overflow-hidden" data-biome="monsoon">
+<!-- ============================================================ CHAPTER X -->
+<section id="ch10" class="chapter relative py-32 lg:py-44 overflow-hidden" data-biome="mangrove">
+  <div class="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
+    <div class="rv flex items-center gap-5 mb-8">
+      <span class="num">X</span>
+      <div>
+        <p class="eyebrow">Chapter Ten</p>
+        <p class="font-mono text-[.6rem] tracking-[.22em] uppercase text-bonefaint mt-2">Reputation Management &amp; The Review Flywheel</p>
+      </div>
+    </div>
+    <h2 class="h-chapter rv mb-10 max-w-[22ch]">Reviews are not luck. They are routed.</h2>
+    <div class="rule w-40 mb-12 rv"></div>
+
+    <div class="grid lg:grid-cols-12 gap-14 mb-16">
+      <div class="lg:col-span-7">
+        <p class="dialogue rv mb-6">Most lodges treat reviews as weather. Something that happens to them. Then they wonder why the one guest who had a difficult drive is the loudest voice on the page.</p>
+        <p class="dialogue rv mb-6">Reviews are a routing problem, and routing is an operational discipline. Every departing guest is already in a WhatsApp thread with the concierge who arranged their drives. That thread is the highest-response channel we will ever own, and it closes the loop while the guest is still in the vehicle to the airstrip.</p>
+        <p class="dialogue rv mb-6">The routing is simple and it is honest. We ask one question. A delighted guest is guided to the public platform where their voice compounds. A guest with a real complaint is routed to a human being who can still fix it, <strong>before it becomes a permanent public record.</strong> That is not suppression. It is service arriving in time to matter.</p>
+        <p class="dialogue rv mb-10">The compounding is the point. Google ranks the property, TripAdvisor Luxe ranks the category, and Condé Nast Traveler Readers' Choice runs on an annual voting window we can prepare for eleven months in advance.</p>
+        <div class="rv flex flex-wrap gap-3">
+          <span class="src">Source: SiteMinder Global Hotel Audit</span>
+          <span class="src">Source: WVR Commercial Architecture</span>
+        </div>
+      </div>
+      <div class="lg:col-span-5">
+        <div class="panel p-8 rv h-full" data-hot>
+          <p class="eyebrow mb-8">Post-Stay Routing</p>
+          <ol class="space-y-6">
+            <li class="flex gap-5">
+              <span class="font-mono text-[.6rem] text-gold pt-1">01</span>
+              <div>
+                <p class="font-display text-sm uppercase tracking-tight mb-2">Departure, hour zero</p>
+                <p class="dialogue text-[.9rem]">The concierge sends one message on the existing thread. Not a form. A sentence, from the person they already know.</p>
+              </div>
+            </li>
+            <li class="flex gap-5">
+              <span class="font-mono text-[.6rem] text-gold pt-1">02</span>
+              <div>
+                <p class="font-display text-sm uppercase tracking-tight mb-2">The fork</p>
+                <p class="dialogue text-[.9rem]">Delighted goes to Google and TripAdvisor with a deep link. Anything short of it goes straight to the general manager's phone.</p>
+              </div>
+            </li>
+            <li class="flex gap-5">
+              <span class="font-mono text-[.6rem] text-gold pt-1">03</span>
+              <div>
+                <p class="font-display text-sm uppercase tracking-tight mb-2">Day three</p>
+                <p class="dialogue text-[.9rem]">The naturalist sends the guest their own sighting log and photographs. This is when the second review, the detailed one, gets written.</p>
+              </div>
+            </li>
+            <li class="flex gap-5">
+              <span class="font-mono text-[.6rem] text-gold pt-1">04</span>
+              <div>
+                <p class="font-display text-sm uppercase tracking-tight mb-2">Voting season</p>
+                <p class="dialogue text-[.9rem]">The Readers' Choice window is worked deliberately, from the patron list, every single year.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6 mb-8">
+      <div class="panel p-8 rv" data-hot>
+        <i data-lucide="star" class="w-6 h-6 text-goldsoft mb-6"></i>
+        <h3 class="font-display text-lg uppercase tracking-tight mb-4">Google Business Profile</h3>
+        <p class="dialogue text-[.92rem]">Verified five-star volume from real stays, with every single review answered by a named person within 24 hours. This is the first thing a chief of staff sees and often the only thing they check.</p>
+      </div>
+      <div class="panel p-8 rv" data-hot>
+        <i data-lucide="map-pin" class="w-6 h-6 text-goldsoft mb-6"></i>
+        <h3 class="font-display text-lg uppercase tracking-tight mb-4">TripAdvisor Luxe</h3>
+        <p class="dialogue text-[.92rem]">Category rank in Tadoba is a recency and consistency game, not a volume game. Steady routed reviews across the year beat a launch spike that decays by the second season.</p>
+      </div>
+      <div class="panel p-8 rv" data-hot>
+        <i data-lucide="award" class="w-6 h-6 text-goldsoft mb-6"></i>
+        <h3 class="font-display text-lg uppercase tracking-tight mb-4">Condé Nast Readers' Choice</h3>
+        <p class="dialogue text-[.92rem]">An annual voting window, worked from the patron list rather than left to chance. One listing here does more for the consortia tier than a year of paid media.</p>
+      </div>
+    </div>
+
+    <div class="panel p-10 lg:p-14 rv" data-hot>
+      <p class="pull max-w-[42ch]">A five-star average is not a marketing outcome. It is proof that the operation did what the sales promise said it would.</p>
+    </div>
+  </div>
+  <svg class="plane fore" data-par="0.22" viewBox="0 0 1600 260" preserveAspectRatio="xMidYMax slice" style="height:13vh;opacity:.6"><use href="#plane-fore"/></svg>
+</section>
+
+<!-- ============================================================ CHAPTER XI -->
+<section id="ch11" class="chapter relative py-32 lg:py-44 overflow-hidden" data-biome="monsoon">
   <svg class="plane hang" viewBox="0 0 1600 260" preserveAspectRatio="xMidYMin slice" style="height:18vh;opacity:.8"><use href="#plane-hang"/></svg>
   <div class="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
     <div class="rv flex items-center gap-5 mb-8">
-      <span class="num">VI</span>
+      <span class="num">XI</span>
       <div>
-        <p class="eyebrow">Chapter Six</p>
+        <p class="eyebrow">Chapter Eleven</p>
         <p class="font-mono text-[.6rem] tracking-[.22em] uppercase text-bonefaint mt-2">The 365-Day Forest &amp; Monsoon Revenue Pivot</p>
       </div>
     </div>
@@ -931,13 +1559,13 @@ a.gold-link:hover{color:#fff;border-color:#fff}
   </div>
 </section>
 
-<!-- ============================================================ CHAPTER VII -->
-<section id="ch7" class="chapter relative py-32 lg:py-44 overflow-hidden" data-biome="teak">
+<!-- ============================================================ CHAPTER XII -->
+<section id="ch12" class="chapter relative py-32 lg:py-44 overflow-hidden" data-biome="teak">
   <div class="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
     <div class="rv flex items-center gap-5 mb-8">
-      <span class="num">VII</span>
+      <span class="num">XII</span>
       <div>
-        <p class="eyebrow">Chapter Seven</p>
+        <p class="eyebrow">Chapter Twelve</p>
         <p class="font-mono text-[.6rem] tracking-[.22em] uppercase text-bonefaint mt-2">High-Yield Retention &amp; The Founders' Club</p>
       </div>
     </div>
@@ -947,7 +1575,7 @@ a.gold-link:hover{color:#fff;border-color:#fff}
     <div class="grid lg:grid-cols-12 gap-14 mb-16">
       <div class="lg:col-span-7">
         <p class="dialogue rv mb-6">Every safari operator with a repeat rate worth having knows this and almost none of them build for it. Nobody flies to Tadoba twice for the linen. They come back for a man named Sunil who reads pugmarks in a dry riverbed and finds the cubs when four other vehicles have given up.</p>
-        <p class="dialogue rv mb-6">So retention is not a loyalty programme. It is emotional continuity with a tracked animal and a named human being. We publish a quarterly dispatch on the tiger lineages our guests personally saw. T-shaped territory maps, cub survival, the matriarch's new range. The guest who watched a cub in 2029 will book 2031 to see her hold ground.</p>
+        <p class="dialogue rv mb-6">So retention is not a loyalty programme. It is emotional continuity with a tracked animal and a named human being. On each guest's stay anniversary the CRM sends a video dispatch following the exact cubs they encountered: territory shifts, survival, the matriarch's new range. The guest who watched a cub in 2029 books 2031 to see her hold ground. Run properly, that mechanic targets a <strong>35 percent or better repeat booking rate across 24-month cycles</strong>.</p>
         <p class="dialogue rv mb-10">And we formalise the top of that pyramid before the doors open.</p>
         <div class="rv flex flex-wrap gap-3">
           <span class="src">Source: WVR Commercial Architecture</span>
@@ -963,7 +1591,7 @@ a.gold-link:hover{color:#fff;border-color:#fff}
             <li class="flex gap-4"><span class="text-gold font-mono text-xs pt-1">&#9679;</span><p class="dialogue text-[.92rem]">Upfront stay deposit committed before opening, converting pre-opening marketing spend into working capital.</p></li>
             <li class="flex gap-4"><span class="text-gold font-mono text-xs pt-1">&#9679;</span><p class="dialogue text-[.92rem]">Guaranteed peak dates held in perpetuity, including the Diwali and New Year windows every competitor fights over.</p></li>
             <li class="flex gap-4"><span class="text-gold font-mono text-xs pt-1">&#9679;</span><p class="dialogue text-[.92rem]">Quarterly lineage dispatch on the tigers tracked from their own drives.</p></li>
-            <li class="flex gap-4"><span class="text-gold font-mono text-xs pt-1">&#9679;</span><p class="dialogue text-[.92rem]">One annual peer referral allocation per member, acquired at <strong>zero cost of acquisition</strong>.</p></li>
+            <li class="flex gap-4"><span class="text-gold font-mono text-xs pt-1">&#9679;</span><p class="dialogue text-[.92rem]">One non-transferable <strong>Sanctuary Privilege Pass</strong> issued annually for an immediate peer. Named to a specific guest, void if sold or traded, and redeemable only against dates the member does not hold.</p></li>
             <li class="flex gap-4"><span class="text-gold font-mono text-xs pt-1">&#9679;</span><p class="dialogue text-[.92rem]">First right of refusal on Pench, Bandhavgarh and Kanha at opening.</p></li>
           </ul>
         </div>
@@ -971,20 +1599,20 @@ a.gold-link:hover{color:#fff;border-color:#fff}
     </div>
 
     <div class="panel p-10 lg:p-14 rv" data-hot>
-      <p class="pull max-w-[40ch]">Fifty members, one referral each, every year. That is a hundred high-trust households by 2030 without a rupee of paid acquisition.</p>
+      <p class="pull max-w-[44ch]">Fifty patrons, one pass each. That is 50 guaranteed high-trust stays a year at zero cost of acquisition, arriving pre-qualified by someone who already trusts us.</p>
       <div class="mt-8"><span class="src">Source: WVR Commercial Architecture</span></div>
     </div>
   </div>
   <svg class="plane mid" viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice" style="height:20vh;opacity:.6"><use href="#plane-mid"/></svg>
 </section>
 
-<!-- ============================================================ CHAPTER VIII -->
-<section id="ch8" class="chapter relative py-32 lg:py-44 overflow-hidden" data-biome="savannah">
+<!-- ============================================================ CHAPTER XIII -->
+<section id="ch13" class="chapter relative py-32 lg:py-44 overflow-hidden" data-biome="savannah">
   <div class="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
     <div class="rv flex items-center gap-5 mb-8">
-      <span class="num">VIII</span>
+      <span class="num">XIII</span>
       <div>
-        <p class="eyebrow">Chapter Eight</p>
+        <p class="eyebrow">Chapter Thirteen</p>
         <p class="font-mono text-[.6rem] tracking-[.22em] uppercase text-bonefaint mt-2">Enterprise Scale &amp; The National Spine</p>
       </div>
     </div>
@@ -994,7 +1622,7 @@ a.gold-link:hover{color:#fff;border-color:#fff}
     <div class="grid lg:grid-cols-12 gap-14 mb-20">
       <div class="lg:col-span-7">
         <p class="dialogue rv mb-6">Here is the argument that justifies hiring a commercial lead two years early rather than a booking manager three months before opening.</p>
-        <p class="dialogue rv mb-6">Everything in Chapter Five is a one-time build. The Abercrombie &amp; Kent contract, the Virtuoso listing and inspection, the Relais &amp; Châteaux candidacy, the CRM patron architecture, the rate integrity doctrine, the thirty-minute proposal machinery, the sales playbook. <strong>You invest in this engine once, and you deploy it across four sanctuaries.</strong></p>
+        <p class="dialogue rv mb-6">Everything in Chapter Nine is a one-time build. The Abercrombie &amp; Kent contract, the Virtuoso listing and inspection, the Relais &amp; Châteaux candidacy, the CRM patron architecture, the rate integrity doctrine, the thirty-minute proposal machinery, the sales playbook. <strong>You invest in this engine once, and you deploy it across four sanctuaries.</strong></p>
         <p class="dialogue rv mb-10">Pench in 2029 does not renegotiate with the DMCs. It is added as an allocation line to a contract that already exists. That is the difference between four lodges and one brand, and it is worth considerably more than four times the multiple.</p>
         <div class="rv flex flex-wrap gap-3">
           <span class="src">Source: WVR Commercial Architecture</span>
@@ -1018,35 +1646,126 @@ a.gold-link:hover{color:#fff;border-color:#fff}
     <div class="grid md:grid-cols-4 gap-6">
       <div class="panel p-8 rv" data-hot>
         <p class="font-mono text-xs text-gold tracking-[.2em] mb-6">2028</p>
-        <h3 class="font-display text-xl uppercase tracking-tight mb-3">Tadoba</h3>
+        <h3 class="font-display text-xl uppercase tracking-tight mb-1">Tadoba</h3>
+        <p class="font-mono text-[.58rem] tracking-[.18em] uppercase text-goldsoft mb-4">20 keys</p>
         <p class="dialogue text-[.9rem]">The engine is designed, contracted and proven here. Highest tiger density in central India and the shortest drive from the Mumbai and Pune source markets.</p>
       </div>
       <div class="panel p-8 rv" data-hot>
         <p class="font-mono text-xs text-gold tracking-[.2em] mb-6">2029</p>
-        <h3 class="font-display text-xl uppercase tracking-tight mb-3">Pench</h3>
+        <h3 class="font-display text-xl uppercase tracking-tight mb-1">Pench</h3>
+        <p class="font-mono text-[.58rem] tracking-[.18em] uppercase text-goldsoft mb-4">22 keys</p>
         <p class="dialogue text-[.9rem]">First port of the spine. Two-sanctuary itineraries begin, immediately raising average length of stay across the group.</p>
       </div>
       <div class="panel p-8 rv" data-hot>
         <p class="font-mono text-xs text-gold tracking-[.2em] mb-6">2030</p>
-        <h3 class="font-display text-xl uppercase tracking-tight mb-3">Bandhavgarh</h3>
+        <h3 class="font-display text-xl uppercase tracking-tight mb-1">Bandhavgarh</h3>
+        <p class="font-mono text-[.58rem] tracking-[.18em] uppercase text-goldsoft mb-4">24 keys</p>
         <p class="dialogue text-[.9rem]">The name that sells the circuit to foreign inbound. Unlocks the fourteen-night contracted DMC package at full rate.</p>
       </div>
       <div class="panel p-8 rv" data-hot>
         <p class="font-mono text-xs text-gold tracking-[.2em] mb-6">2031</p>
-        <h3 class="font-display text-xl uppercase tracking-tight mb-3">Kanha</h3>
+        <h3 class="font-display text-xl uppercase tracking-tight mb-1">Kanha</h3>
+        <p class="font-mono text-[.58rem] tracking-[.18em] uppercase text-goldsoft mb-4">26 keys</p>
         <p class="dialogue text-[.9rem]">The spine closes. Four sanctuaries, one patron database, one rate doctrine, and a defensible claim to category leadership in Indian luxury wilderness.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============================================================ CHAPTER IX -->
-<section id="ch9" class="chapter relative py-32 lg:py-44 overflow-hidden" data-biome="mangrove">
+<!-- ============================================================ CHAPTER XIV -->
+<section id="ch14" class="chapter relative py-32 lg:py-44 overflow-hidden" data-biome="savannah">
   <div class="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
     <div class="rv flex items-center gap-5 mb-8">
-      <span class="num">IX</span>
+      <span class="num">XIV</span>
       <div>
-        <p class="eyebrow">Chapter Nine</p>
+        <p class="eyebrow">Chapter Fourteen</p>
+        <p class="font-mono text-[.6rem] tracking-[.22em] uppercase text-bonefaint mt-2">The Lean Commercial Team &amp; Budget Stack</p>
+      </div>
+    </div>
+    <h2 class="h-chapter rv mb-10 max-w-[22ch]">Three people. One doctrine. No agency retainer.</h2>
+    <div class="rule w-40 mb-12 rv"></div>
+
+    <div class="grid lg:grid-cols-12 gap-14 mb-20">
+      <div class="lg:col-span-7">
+        <p class="dialogue rv mb-6">Everything described so far runs on three people. Not thirty, and not an agency of record.</p>
+        <p class="dialogue rv mb-6">That is not cost-cutting. It is a structural requirement. At twenty keys the guest can tell how many people stand between them and a decision, and every additional layer makes the thirty-minute standard impossible to hold.</p>
+        <p class="dialogue rv mb-10">The budget follows the same logic. Nothing goes to paid media before opening. Every rupee goes into rooms where the buyer is physically present, into content the forest gives us for the cost of a camera trap, or into the tooling that keeps the response time honest.</p>
+        <div class="rv flex flex-wrap gap-3">
+          <span class="src">Source: WVR Commercial Architecture</span>
+          <span class="src">Source: Horwath HTL Safari Benchmark</span>
+        </div>
+      </div>
+      <div class="lg:col-span-5">
+        <div class="panel p-8 rv h-full" data-hot>
+          <p class="eyebrow mb-8">Pre-Opening Budget Allocation</p>
+          <div class="space-y-7">
+            <div>
+              <div class="flex justify-between items-baseline mb-2">
+                <span class="font-display text-[.82rem] uppercase tracking-tight">Experiential chef salons</span>
+                <span class="font-mono text-xs text-goldsoft">40%</span>
+              </div>
+              <div class="h-[3px] bg-[rgba(255,255,255,.07)]"><div class="h-full bg-goldsoft bar" data-w="40"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between items-baseline mb-2">
+                <span class="font-display text-[.82rem] uppercase tracking-tight">Documentary &amp; camera-trap engine</span>
+                <span class="font-mono text-xs text-goldsoft">25%</span>
+              </div>
+              <div class="h-[3px] bg-[rgba(255,255,255,.07)]"><div class="h-full bg-goldsoft bar" data-w="25"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between items-baseline mb-2">
+                <span class="font-display text-[.82rem] uppercase tracking-tight">Consortia &amp; DMC hard-hat FAMs</span>
+                <span class="font-mono text-xs text-goldsoft">20%</span>
+              </div>
+              <div class="h-[3px] bg-[rgba(255,255,255,.07)]"><div class="h-full bg-goldsoft bar" data-w="20"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between items-baseline mb-2">
+                <span class="font-display text-[.82rem] uppercase tracking-tight">ABM &amp; concierge tooling</span>
+                <span class="font-mono text-xs text-goldsoft">15%</span>
+              </div>
+              <div class="h-[3px] bg-[rgba(255,255,255,.07)]"><div class="h-full bg-goldsoft bar" data-w="15"></div></div>
+            </div>
+          </div>
+          <div class="rule w-full my-8"></div>
+          <p class="dialogue text-[.9rem]">Zero paid media before opening. The two years of relationship capital are the media plan.</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="eyebrow mb-8 rv">The Three Roles</p>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="panel p-8 rv" data-hot>
+        <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-6">ROLE 01</p>
+        <h3 class="font-display text-lg uppercase tracking-tight mb-2">Head of Marketing &amp; Sales</h3>
+        <p class="font-mono text-[.58rem] tracking-[.16em] uppercase text-goldsoft mb-5">Dhruv Sthapak</p>
+        <p class="dialogue text-[.9rem]">Owns strategy, the distribution architecture, consortia and DMC contracting, rate doctrine and commercial P&amp;L. Personally holds the gatekeeper relationships and closes the Founders' Club.</p>
+      </div>
+      <div class="panel p-8 rv" data-hot>
+        <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-6">ROLE 02</p>
+        <h3 class="font-display text-lg uppercase tracking-tight mb-2">VIP Reservations &amp; SLA Specialist</h3>
+        <p class="font-mono text-[.58rem] tracking-[.16em] uppercase text-goldsoft mb-5">Hired T-9 months</p>
+        <p class="dialogue text-[.9rem]">Owns the thirty-minute standard. Builds every bespoke video proposal and itinerary, and is the single point of contact for luxury DMC and consortia liaison.</p>
+      </div>
+      <div class="panel p-8 rv" data-hot>
+        <p class="font-mono text-[.6rem] tracking-[.2em] text-gold mb-6">ROLE 03</p>
+        <h3 class="font-display text-lg uppercase tracking-tight mb-2">Naturalist Content &amp; CRM Lead</h3>
+        <p class="font-mono text-[.58rem] tracking-[.16em] uppercase text-goldsoft mb-5">Hired T-18 months</p>
+        <p class="dialogue text-[.9rem]">Field documentation, camera-trap essays, post-stay photo albums and the tiger lineage dispatches. Owns the patron database and every nurture sequence running through it.</p>
+      </div>
+    </div>
+  </div>
+  <svg class="plane fore" data-par="0.24" viewBox="0 0 1600 260" preserveAspectRatio="xMidYMax slice" style="height:14vh;opacity:.6"><use href="#plane-fore"/></svg>
+</section>
+
+<!-- ============================================================ CHAPTER XV -->
+<section id="ch15" class="chapter relative py-32 lg:py-44 overflow-hidden" data-biome="mangrove">
+  <div class="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
+    <div class="rv flex items-center gap-5 mb-8">
+      <span class="num">XV</span>
+      <div>
+        <p class="eyebrow">Chapter Fifteen</p>
         <p class="font-mono text-[.6rem] tracking-[.22em] uppercase text-bonefaint mt-2">Interactive Board Financial Simulator</p>
       </div>
     </div>
@@ -1056,7 +1775,7 @@ a.gold-link:hover{color:#fff;border-color:#fff}
 
     <div class="grid lg:grid-cols-12 gap-8">
       <!-- Controls -->
-      <div class="lg:col-span-5">
+      <div class="lg:col-span-5 min-w-0">
         <div class="panel p-8 lg:p-10 rv" data-hot>
           <p class="eyebrow mb-10">Board Levers</p>
 
@@ -1065,7 +1784,7 @@ a.gold-link:hover{color:#fff;border-color:#fff}
               <label for="s-adr" class="font-display text-sm uppercase tracking-tight">Average Daily Rate</label>
               <output id="o-adr" class="font-mono text-base text-goldsoft">₹75,000</output>
             </div>
-            <input id="s-adr" class="slider" type="range" min="55000" max="120000" step="1000" value="75000">
+            <input id="s-adr" class="slider" type="range" min="55000" max="120000" step="2500" value="75000">
             <div class="flex justify-between mt-3 font-mono text-[.55rem] tracking-[.16em] text-bonefaint">
               <span>₹55,000</span><span>₹120,000</span>
             </div>
@@ -1074,9 +1793,9 @@ a.gold-link:hover{color:#fff;border-color:#fff}
           <div class="mb-10">
             <div class="flex justify-between items-baseline mb-4">
               <label for="s-occ" class="font-display text-sm uppercase tracking-tight">365-Day Occupancy</label>
-              <output id="o-occ" class="font-mono text-base text-goldsoft">62%</output>
+              <output id="o-occ" class="font-mono text-base text-goldsoft">65%</output>
             </div>
-            <input id="s-occ" class="slider" type="range" min="45" max="85" step="1" value="62">
+            <input id="s-occ" class="slider" type="range" min="45" max="85" step="1" value="65">
             <div class="flex justify-between mt-3 font-mono text-[.55rem] tracking-[.16em] text-bonefaint">
               <span>45%</span><span>85%</span>
             </div>
@@ -1085,9 +1804,9 @@ a.gold-link:hover{color:#fff;border-color:#fff}
           <div class="mb-10">
             <div class="flex justify-between items-baseline mb-4">
               <label for="s-dir" class="font-display text-sm uppercase tracking-tight">Direct Booking Mix</label>
-              <output id="o-dir" class="font-mono text-base text-goldsoft">30%</output>
+              <output id="o-dir" class="font-mono text-base text-goldsoft">35%</output>
             </div>
-            <input id="s-dir" class="slider" type="range" min="15" max="50" step="1" value="30">
+            <input id="s-dir" class="slider" type="range" min="15" max="50" step="1" value="35">
             <div class="flex justify-between mt-3 font-mono text-[.55rem] tracking-[.16em] text-bonefaint">
               <span>15%</span><span>50%</span>
             </div>
@@ -1107,27 +1826,29 @@ a.gold-link:hover{color:#fff;border-color:#fff}
       </div>
 
       <!-- Outputs -->
-      <div class="lg:col-span-7 space-y-8">
+      <div class="lg:col-span-7 min-w-0 space-y-8">
         <div class="grid sm:grid-cols-3 gap-6">
           <div class="panel p-7 rv" data-hot>
             <p class="font-mono text-[.58rem] tracking-[.18em] uppercase text-bonefaint mb-4">Gross Annual Revenue</p>
-            <p id="o-gross" class="stat">₹33.95 Cr</p>
+            <p id="o-gross" class="stat">₹35.59 Cr</p>
+            <p id="o-soldnights" class="font-mono text-xs text-bonesoft mt-3">4,745 room nights sold</p>
           </div>
           <div class="panel p-7 rv" data-hot>
             <p class="font-mono text-[.58rem] tracking-[.18em] uppercase text-bonefaint mb-4">Blended Commission</p>
-            <p id="o-comm" class="stat" style="color:var(--ember)">₹3.00 Cr</p>
-            <p id="o-commpct" class="font-mono text-xs text-bonesoft mt-3">8.84% blended</p>
+            <p id="o-comm" class="stat" style="color:var(--ember)">₹2.94 Cr</p>
+            <p id="o-commpct" class="font-mono text-xs text-bonesoft mt-3">8.25% blended</p>
           </div>
           <div class="panel p-7 rv" data-hot>
             <p class="font-mono text-[.58rem] tracking-[.18em] uppercase text-bonefaint mb-4">Net Retained Yield</p>
-            <p id="o-net" class="stat">₹30.95 Cr</p>
+            <p id="o-net" class="stat">₹32.65 Cr</p>
+            <p id="o-perkey" class="font-mono text-xs text-bonesoft mt-3">₹1.63 Cr per key</p>
           </div>
         </div>
 
         <div class="panel p-8 lg:p-10 rv" data-hot>
           <div class="flex items-center justify-between mb-8">
             <p class="eyebrow">Channel Mix, Live</p>
-            <p id="o-verdict" class="font-mono text-[.58rem] tracking-[.18em] uppercase text-goldsoft">Within 11.5% ceiling</p>
+            <p id="o-verdict" class="font-mono text-[.58rem] tracking-[.18em] uppercase text-goldsoft">Within &lt; 11.5% Ceiling</p>
           </div>
           <div id="mixbars" class="space-y-6"></div>
           <div class="rule w-full my-8"></div>
@@ -1147,14 +1868,14 @@ a.gold-link:hover{color:#fff;border-color:#fff}
   </div>
 </section>
 
-<!-- ============================================================ CHAPTER X -->
-<section id="ch10" class="chapter relative py-32 lg:py-48 overflow-hidden" data-biome="teak">
+<!-- ============================================================ CHAPTER XVI -->
+<section id="ch16" class="chapter relative py-32 lg:py-48 overflow-hidden" data-biome="teak">
   <svg class="plane hang" viewBox="0 0 1600 260" preserveAspectRatio="xMidYMin slice" style="height:20vh"><use href="#plane-hang"/></svg>
   <div class="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
     <div class="rv flex items-center gap-5 mb-8">
-      <span class="num">X</span>
+      <span class="num">XVI</span>
       <div>
-        <p class="eyebrow">Chapter Ten</p>
+        <p class="eyebrow">Chapter Sixteen</p>
         <p class="font-mono text-[.6rem] tracking-[.22em] uppercase text-bonefaint mt-2">The First Commercial Hire Mandate</p>
       </div>
     </div>
@@ -1204,27 +1925,24 @@ a.gold-link:hover{color:#fff;border-color:#fff}
   <svg class="plane mid" viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice" style="height:24vh"><use href="#plane-mid"/></svg>
   <svg class="plane fore" viewBox="0 0 1600 260" preserveAspectRatio="xMidYMax slice" style="height:16vh"><use href="#plane-fore"/></svg>
 </section>
-
 </main>
 
 <footer class="relative z-10 hairline py-14">
   <div class="max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16 flex flex-col md:flex-row gap-6 justify-between items-start md:items-center">
-    <p class="font-mono text-[.56rem] tracking-[.22em] uppercase text-bonefaint">Wildlife Vintage Resorts &middot; Tadoba 2028 &middot; Confidential board document</p>
-    <p class="font-mono text-[.56rem] tracking-[.22em] uppercase text-bonefaint">Prepared by Dhruv Sthapak &middot; <a href="mailto:sthapakdhruv@gmail.com" class="gold-link">sthapakdhruv@gmail.com</a></p>
+    <p class="font-mono text-[.56rem] tracking-[.22em] uppercase text-bonefaint">Wildlife Vintage Resorts &middot; Tadoba 2028 &middot; Commercial operating blueprint</p>
+    <p class="font-mono text-[.56rem] tracking-[.22em] uppercase text-bonefaint">Dhruv Sthapak &middot; Head of Marketing &amp; Sales &middot; <a href="mailto:sthapakdhruv@gmail.com" class="gold-link">sthapakdhruv@gmail.com</a></p>
   </div>
   <div class="max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16 mt-8">
     <p class="text-[.66rem] leading-relaxed text-bonefaint font-light max-w-[90ch]">Market sizing, UHNW household distribution, commission benchmarks and monsoon closure data are attributed to the sources named in each badge. Rate, mix and yield figures are the proposed commercial architecture for this venture and are modelling assumptions, not reported results.</p>
   </div>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="https://unpkg.com/lucide@latest"></script>
 <script>
 (function(){
 'use strict';
 var REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var COARSE  = !window.matchMedia('(hover:hover) and (pointer:fine)').matches;
 
 /* =========================================================
    1. ICONS
@@ -1233,28 +1951,163 @@ function drawIcons(){ if (window.lucide && window.lucide.createIcons) window.luc
 drawIcons();
 
 /* =========================================================
-   2. CUSTOM PRECISION GOLD CURSOR
+   2. BIOME PALETTES
+   ========================================================= */
+var BIOMES = {
+  teak:     { a:'#0a1207', b:'#040705', glow:'rgba(229,195,104,.13)', spark:'229,195,104', mote:'150,168,120' },
+  savannah: { a:'#14100a', b:'#050403', glow:'rgba(242,196,106,.14)', spark:'242,196,106', mote:'186,164,112' },
+  mangrove: { a:'#071110', b:'#030706', glow:'rgba(52,211,153,.11)',  spark:'120,225,182', mote:'104,170,148' },
+  monsoon:  { a:'#0c1116', b:'#04070a', glow:'rgba(169,196,221,.12)', spark:'186,210,232', mote:'132,156,180' }
+};
+var biome = BIOMES.teak;
+var root = document.documentElement;
+
+function setBiome(name){
+  var b = BIOMES[name] || BIOMES.teak;
+  if (b === biome) return;
+  biome = b;
+  root.style.setProperty('--biome-a', b.a);
+  root.style.setProperty('--biome-b', b.b);
+  root.style.setProperty('--biome-glow', b.glow);
+}
+setBiome('teak');
+
+/* =========================================================
+   3. 2D ZEN AMBIENT CANVAS
+   Golden fireflies and drifting motes under a soft wind field.
+   Budgeted for a locked 60fps on mobile: capped counts, capped
+   device pixel ratio, and no work at all while the tab is hidden.
+   ========================================================= */
+(function ambient(){
+  var cvs = document.getElementById('ambient');
+  if (!cvs || REDUCED) { if (cvs) cvs.style.display = 'none'; return; }
+  var ctx = cvs.getContext('2d', { alpha: true });
+  if (!ctx) { cvs.style.display = 'none'; return; }
+
+  var W = 0, H = 0, dpr = 1;
+  var small = window.innerWidth < 760;
+  var FLIES = small ? 34 : 68;
+  var MOTES = small ? 22 : 46;
+  var flies = [], motes = [];
+
+  function rand(a, b){ return a + Math.random() * (b - a); }
+
+  function seed(){
+    flies.length = 0; motes.length = 0;
+    for (var i = 0; i < FLIES; i++){
+      flies.push({
+        x: rand(0, W), y: rand(0, H),
+        r: rand(0.9, 2.4),
+        ph: rand(0, Math.PI * 2),
+        sp: rand(0.35, 1.1),
+        amp: rand(0.16, 0.55),
+        drift: rand(-0.09, 0.09)
+      });
+    }
+    for (var j = 0; j < MOTES; j++){
+      motes.push({
+        x: rand(0, W), y: rand(-H * 0.2, H),
+        r: rand(0.6, 1.9),
+        vy: rand(0.10, 0.32),
+        ph: rand(0, Math.PI * 2),
+        sway: rand(0.18, 0.62),
+        a: rand(0.08, 0.26)
+      });
+    }
+  }
+
+  function resize(){
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth; H = window.innerHeight;
+    cvs.width = Math.floor(W * dpr);
+    cvs.height = Math.floor(H * dpr);
+    cvs.style.width = W + 'px';
+    cvs.style.height = H + 'px';
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var wasSmall = small;
+    small = window.innerWidth < 760;
+    if (wasSmall !== small){ FLIES = small ? 34 : 68; MOTES = small ? 22 : 46; }
+    seed();
+  }
+
+  // A single shared wind field keeps every particle in the same weather.
+  function wind(y, t){
+    return Math.sin(t * 0.31 + y * 0.0042) * 0.34 + Math.sin(t * 0.11) * 0.12;
+  }
+
+  var last = 0;
+  function frame(now){
+    requestAnimationFrame(frame);
+    if (document.hidden) { last = now; return; }
+    // Clamp the step so a backgrounded tab cannot teleport the field on return.
+    var dt = Math.min((now - last) / 16.667, 2.5);
+    last = now;
+    var t = now / 1000;
+
+    ctx.clearRect(0, 0, W, H);
+    ctx.globalCompositeOperation = 'lighter';
+
+    var i, p, gx, gy, g, a;
+    for (i = 0; i < motes.length; i++){
+      p = motes[i];
+      p.y += p.vy * dt;
+      p.x += (wind(p.y, t) * p.sway + Math.sin(t * 0.5 + p.ph) * 0.14) * dt;
+      if (p.y > H + 8){ p.y = -8; p.x = rand(0, W); }
+      if (p.x < -12) p.x = W + 12; else if (p.x > W + 12) p.x = -12;
+      ctx.beginPath();
+      ctx.fillStyle = 'rgba(' + biome.mote + ',' + p.a.toFixed(3) + ')';
+      ctx.arc(p.x, p.y, p.r, 0, 6.283);
+      ctx.fill();
+    }
+
+    for (i = 0; i < flies.length; i++){
+      p = flies[i];
+      p.x += (Math.sin(t * p.sp + p.ph) * p.amp + wind(p.y, t) * 0.5 + p.drift) * dt;
+      p.y += (Math.cos(t * p.sp * 0.78 + p.ph) * p.amp * 0.72) * dt;
+      if (p.x < -20) p.x = W + 20; else if (p.x > W + 20) p.x = -20;
+      if (p.y < -20) p.y = H + 20; else if (p.y > H + 20) p.y = -20;
+      // Slow asynchronous pulse, the way a firefly actually behaves.
+      a = 0.22 + 0.46 * (0.5 + 0.5 * Math.sin(t * 1.5 * p.sp + p.ph * 2.1));
+      gx = p.x; gy = p.y;
+      g = ctx.createRadialGradient(gx, gy, 0, gx, gy, p.r * 7);
+      g.addColorStop(0,   'rgba(' + biome.spark + ',' + a.toFixed(3) + ')');
+      g.addColorStop(0.35,'rgba(' + biome.spark + ',' + (a * 0.28).toFixed(3) + ')');
+      g.addColorStop(1,   'rgba(' + biome.spark + ',0)');
+      ctx.fillStyle = g;
+      ctx.beginPath();
+      ctx.arc(gx, gy, p.r * 7, 0, 6.283);
+      ctx.fill();
+    }
+
+    ctx.globalCompositeOperation = 'source-over';
+  }
+
+  resize();
+  window.addEventListener('resize', resize, { passive: true });
+  requestAnimationFrame(function(n){ last = n; requestAnimationFrame(frame); });
+})();
+
+/* =========================================================
+   4. CUSTOM PRECISION GOLD CURSOR (fine pointers only)
    ========================================================= */
 (function cursor(){
-  var fine = window.matchMedia('(hover:hover) and (pointer:fine)').matches;
-  if (!fine) return;
+  if (COARSE) return;
   var dot = document.getElementById('cur-dot');
   var ring = document.getElementById('cur-ring');
-  var mx = window.innerWidth/2, my = window.innerHeight/2;
+  if (!dot || !ring) return;
+  var mx = window.innerWidth / 2, my = window.innerHeight / 2;
   var rx = mx, ry = my, dx = mx, dy = my;
-  window.addEventListener('mousemove', function(e){ mx = e.clientX; my = e.clientY; }, {passive:true});
+  window.addEventListener('mousemove', function(e){ mx = e.clientX; my = e.clientY; }, { passive: true });
   (function tick(){
-    dx += (mx - dx) * 0.62;
-    dy += (my - dy) * 0.62;
-    rx += (mx - rx) * 0.15;
-    ry += (my - ry) * 0.15;
+    dx += (mx - dx) * 0.62; dy += (my - dy) * 0.62;
+    rx += (mx - rx) * 0.15; ry += (my - ry) * 0.15;
     dot.style.transform  = 'translate3d(' + dx + 'px,' + dy + 'px,0)';
     ring.style.transform = 'translate3d(' + rx + 'px,' + ry + 'px,0)';
     requestAnimationFrame(tick);
   })();
   function bind(){
     var hot = document.querySelectorAll('a,button,input,[data-hot]');
-    for (var i=0;i<hot.length;i++){
+    for (var i = 0; i < hot.length; i++){
       hot[i].addEventListener('mouseenter', function(){ ring.classList.add('hot'); });
       hot[i].addEventListener('mouseleave', function(){ ring.classList.remove('hot'); });
     }
@@ -1264,452 +2117,163 @@ drawIcons();
 })();
 
 /* =========================================================
-   3. THREE.JS PROCEDURAL FOREST ENGINE
-   ========================================================= */
-var BIOMES = {
-  teak:     { fog:0x0a1207, terrain:0x2e4a1e, light:0xe8c86a, fire:0xe8b34a, density:0.034 },
-  savannah: { fog:0x141008, terrain:0x6b5324, light:0xf0d089, fire:0xf2c46a, density:0.030 },
-  mangrove: { fog:0x071110, terrain:0x1e4a44, light:0x9fd8c4, fire:0x86e0c0, density:0.038 },
-  monsoon:  { fog:0x0c1116, terrain:0x28414f, light:0xa9c4dd, fire:0xbcd4e8, density:0.046 }
-};
-
-var Forest = (function(){
-  var cvs = document.getElementById('webgl');
-  var renderer, scene, camera, clock;
-  var terrain, terrainBase, terrainMat;
-  var leaves, leafGeo, leafVel;
-  var flies, flyGeo, flyPhase;
-  var flocks = [];
-  var keyLight, ambient;
-  var target = null;
-  var pending = 'teak';
-  var scrollY = 0, ok = false;
-
-  function birdGeometry(){
-    // A single wing: a slim swept triangle pair, origin at the shoulder.
-    var g = new THREE.BufferGeometry();
-    var v = new Float32Array([
-      0, 0, 0,   1.0, 0.06, -0.30,   0.92, 0.0, 0.30,
-      0, 0, 0,   0.92, 0.0, 0.30,    0.34, -0.02, 0.34
-    ]);
-    g.setAttribute('position', new THREE.BufferAttribute(v, 3));
-    g.computeVertexNormals();
-    return g;
-  }
-
-  function makeBird(mat, wingGeo, bodyGeo){
-    var bird = new THREE.Group();
-    var body = new THREE.Mesh(bodyGeo, mat);
-    body.scale.set(0.42, 0.20, 0.20);
-    bird.add(body);
-    var wl = new THREE.Mesh(wingGeo, mat);
-    var wr = new THREE.Mesh(wingGeo, mat);
-    wr.scale.x = -1;
-    bird.add(wl); bird.add(wr);
-    bird.userData.wl = wl;
-    bird.userData.wr = wr;
-    bird.userData.phase = Math.random() * Math.PI * 2;
-    bird.userData.speed = 2.4 + Math.random() * 1.8;
-    return bird;
-  }
-
-  function makeFlock(count, origin, spread, scale){
-    var mat = new THREE.MeshBasicMaterial({ color:0x0b0f08, side:THREE.DoubleSide,
-      transparent:true, opacity:0.92, depthWrite:false });
-    var wingGeo = birdGeometry();
-    var bodyGeo = new THREE.ConeGeometry(0.5, 2.0, 5);
-    bodyGeo.rotateZ(-Math.PI/2);
-    var group = new THREE.Group();
-    var birds = [];
-    for (var i=0;i<count;i++){
-      var b = makeBird(mat, wingGeo, bodyGeo);
-      b.position.set(
-        (Math.random()-0.5) * spread,
-        (Math.random()-0.5) * spread * 0.35,
-        (Math.random()-0.5) * spread * 0.6
-      );
-      b.scale.setScalar(scale * (0.7 + Math.random()*0.6));
-      group.add(b);
-      birds.push(b);
-    }
-    group.position.copy(origin);
-    group.userData.birds = birds;
-    group.userData.t = Math.random() * 100;
-    group.userData.radius = 26 + Math.random() * 14;
-    group.userData.rate = 0.08 + Math.random() * 0.07;
-    group.userData.lift = 3 + Math.random() * 4;
-    scene.add(group);
-    flocks.push(group);
-  }
-
-  function makeTerrain(){
-    var geo = new THREE.PlaneGeometry(190, 130, 96, 66);
-    geo.rotateX(-Math.PI/2);
-    terrainBase = Float32Array.from(geo.attributes.position.array);
-    terrainMat = new THREE.MeshBasicMaterial({
-      color: BIOMES.teak.terrain, wireframe: true, transparent: true, opacity: 0.30
-    });
-    terrain = new THREE.Mesh(geo, terrainMat);
-    terrain.position.set(0, -20, -20);
-    scene.add(terrain);
-  }
-
-  function waterholeDepth(x, z){
-    // Two circular depressions representing waterholes on the forest floor.
-    var d1 = Math.sqrt((x+38)*(x+38) + (z-14)*(z-14));
-    var d2 = Math.sqrt((x-46)*(x-46) + (z+26)*(z+26));
-    var w = 0;
-    if (d1 < 22) w -= (Math.cos(d1/22 * Math.PI) + 1) * 2.6;
-    if (d2 < 17) w -= (Math.cos(d2/17 * Math.PI) + 1) * 2.1;
-    return w;
-  }
-
-  function updateTerrain(t){
-    var pos = terrain.geometry.attributes.position;
-    var arr = pos.array;
-    for (var i=0;i<arr.length;i+=3){
-      var x = terrainBase[i], z = terrainBase[i+2];
-      var h = Math.sin(x*0.055 + t*0.20) * 3.2
-            + Math.cos(z*0.070 - t*0.15) * 2.6
-            + Math.sin((x+z)*0.028 + t*0.09) * 4.1;
-      arr[i+1] = h + waterholeDepth(x, z);
-    }
-    pos.needsUpdate = true;
-  }
-
-  function sprite(inner, outer){
-    var c = document.createElement('canvas');
-    c.width = c.height = 64;
-    var g = c.getContext('2d');
-    var grad = g.createRadialGradient(32, 32, 0, 32, 32, 32);
-    grad.addColorStop(0.0, inner);
-    grad.addColorStop(0.45, outer);
-    grad.addColorStop(1.0, 'rgba(0,0,0,0)');
-    g.fillStyle = grad;
-    g.beginPath(); g.arc(32, 32, 32, 0, Math.PI*2); g.fill();
-    var tex = new THREE.CanvasTexture(c);
-    tex.needsUpdate = true;
-    return tex;
-  }
-
-  function makeLeaves(count){
-    leafGeo = new THREE.BufferGeometry();
-    var p = new Float32Array(count*3);
-    leafVel = new Float32Array(count*3);
-    for (var i=0;i<count;i++){
-      p[i*3]   = (Math.random()-0.5) * 150;
-      p[i*3+1] = Math.random() * 90 - 18;
-      p[i*3+2] = (Math.random()-0.5) * 90 - 10;
-      leafVel[i*3]   = (Math.random()-0.5) * 0.10;
-      leafVel[i*3+1] = -(0.06 + Math.random() * 0.13);
-      leafVel[i*3+2] = (Math.random()-0.5) * 0.08;
-    }
-    leafGeo.setAttribute('position', new THREE.BufferAttribute(p, 3));
-    var mat = new THREE.PointsMaterial({ color:0x8f7a35, size:1.15, transparent:true,
-      opacity:0.5, sizeAttenuation:true, depthWrite:false,
-      map: sprite('rgba(255,240,190,.95)','rgba(160,132,54,.55)') });
-    leaves = new THREE.Points(leafGeo, mat);
-    scene.add(leaves);
-  }
-
-  function updateLeaves(t){
-    var a = leafGeo.attributes.position.array;
-    for (var i=0;i<a.length;i+=3){
-      // wind turbulence: a drifting sinusoidal field, not a straight fall
-      a[i]   += leafVel[i]   + Math.sin(t*0.7 + a[i+1]*0.11) * 0.055;
-      a[i+1] += leafVel[i+1];
-      a[i+2] += leafVel[i+2] + Math.cos(t*0.5 + a[i]*0.09) * 0.03;
-      if (a[i+1] < -22){
-        a[i]   = (Math.random()-0.5) * 150;
-        a[i+1] = 70 + Math.random() * 20;
-        a[i+2] = (Math.random()-0.5) * 90 - 10;
-      }
-    }
-    leafGeo.attributes.position.needsUpdate = true;
-  }
-
-  function makeFlies(count){
-    flyGeo = new THREE.BufferGeometry();
-    var p = new Float32Array(count*3);
-    flyPhase = new Float32Array(count*3);
-    for (var i=0;i<count;i++){
-      p[i*3]   = (Math.random()-0.5) * 130;
-      p[i*3+1] = (Math.random()-0.5) * 55;
-      p[i*3+2] = (Math.random()-0.5) * 80 - 5;
-      flyPhase[i*3]   = Math.random() * Math.PI * 2;
-      flyPhase[i*3+1] = 0.3 + Math.random() * 0.9;
-      flyPhase[i*3+2] = 0.6 + Math.random() * 1.4;
-    }
-    flyGeo.setAttribute('position', new THREE.BufferAttribute(p, 3));
-    var mat = new THREE.PointsMaterial({ color:BIOMES.teak.fire, size:0.95, transparent:true,
-      opacity:0.9, blending:THREE.AdditiveBlending, sizeAttenuation:true, depthWrite:false,
-      map: sprite('rgba(255,255,255,1)','rgba(255,205,110,.6)') });
-    flies = new THREE.Points(flyGeo, mat);
-    scene.add(flies);
-  }
-
-  function updateFlies(t){
-    var a = flyGeo.attributes.position.array;
-    for (var i=0;i<a.length;i+=3){
-      var ph = flyPhase[i], amp = flyPhase[i+1], sp = flyPhase[i+2];
-      a[i]   += Math.sin(t*sp + ph) * 0.028 * amp;
-      a[i+1] += Math.cos(t*sp*0.8 + ph) * 0.024 * amp;
-      a[i+2] += Math.sin(t*sp*0.6 + ph*1.7) * 0.018 * amp;
-    }
-    flyGeo.attributes.position.needsUpdate = true;
-    flies.material.opacity = 0.55 + Math.sin(t*2.1) * 0.28;
-  }
-
-  function updateFlocks(dt, t){
-    for (var f=0; f<flocks.length; f++){
-      var g = flocks[f];
-      g.userData.t += dt;
-      var a = g.userData.t * g.userData.rate;
-      var R = g.userData.radius;
-      // continuous organic flight path across the depth field
-      g.position.x = Math.sin(a) * R * 1.9;
-      g.position.z = Math.cos(a * 0.8) * R - 18;
-      g.position.y = 12 + Math.sin(a * 1.6) * g.userData.lift;
-      g.rotation.y = -a - Math.PI/2;
-      var birds = g.userData.birds;
-      for (var i=0;i<birds.length;i++){
-        var b = birds[i];
-        var flap = Math.sin(t * b.userData.speed * 2.4 + b.userData.phase);
-        // V-wing oscillation
-        b.userData.wl.rotation.z =  flap * 0.72 + 0.16;
-        b.userData.wr.rotation.z = -flap * 0.72 - 0.16;
-        b.position.y += Math.sin(t * 1.4 + b.userData.phase) * 0.006;
-      }
-    }
-  }
-
-  function resize(){
-    if (!ok) return;
-    camera.aspect = window.innerWidth / window.innerHeight;
-    camera.updateProjectionMatrix();
-    renderer.setSize(window.innerWidth, window.innerHeight);
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.75));
-  }
-
-  function init(){
-    if (!window.THREE) return false;
-    target = { fog:new THREE.Color(BIOMES.teak.fog), terrain:new THREE.Color(BIOMES.teak.terrain),
-               light:new THREE.Color(BIOMES.teak.light), fire:new THREE.Color(BIOMES.teak.fire),
-               density:BIOMES.teak.density };
-    try {
-      renderer = new THREE.WebGLRenderer({ canvas: cvs, antialias: true, alpha: false,
-        powerPreference: 'high-performance' });
-    } catch (e){ return false; }
-    renderer.setSize(window.innerWidth, window.innerHeight);
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.75));
-    renderer.setClearColor(BIOMES.teak.fog, 1);
-
-    scene = new THREE.Scene();
-    scene.fog = new THREE.FogExp2(BIOMES.teak.fog, BIOMES.teak.density);
-    camera = new THREE.PerspectiveCamera(56, window.innerWidth/window.innerHeight, 0.1, 400);
-    camera.position.set(0, 6, 52);
-    camera.lookAt(0, 2, -10);
-    clock = new THREE.Clock();
-
-    ambient = new THREE.AmbientLight(0x4a5a34, 0.9);
-    scene.add(ambient);
-    keyLight = new THREE.DirectionalLight(BIOMES.teak.light, 1.1);
-    keyLight.position.set(-30, 46, 18);
-    scene.add(keyLight);
-
-    makeTerrain();
-    var small = window.innerWidth < 760;
-    makeLeaves(small ? 220 : 480);
-    makeFlies(small ? 160 : 340);
-    makeFlock(small ? 7 : 11, new THREE.Vector3(-40, 16, -30), 22, 1.35);
-    makeFlock(small ? 5 : 9,  new THREE.Vector3(38, 22, -60), 26, 1.05);
-    if (!small) makeFlock(6, new THREE.Vector3(0, 28, -90), 30, 0.8);
-
-    window.addEventListener('resize', resize, {passive:true});
-    window.addEventListener('scroll', function(){ scrollY = window.scrollY || 0; }, {passive:true});
-    ok = true;
-    setBiome(pending);
-    return true;
-  }
-
-  function setBiome(name){
-    pending = name || 'teak';
-    if (!ok || !target) return;
-    var b = BIOMES[pending] || BIOMES.teak;
-    target.fog.set(b.fog);
-    target.terrain.set(b.terrain);
-    target.light.set(b.light);
-    target.fire.set(b.fire);
-    target.density = b.density;
-  }
-
-  function frame(){
-    requestAnimationFrame(frame);
-    if (!ok) return;
-    var dt = Math.min(clock.getDelta(), 0.05);
-    var t = clock.getElapsedTime();
-
-    // smooth biome interpolation
-    scene.fog.color.lerp(target.fog, 0.02);
-    scene.fog.density += (target.density - scene.fog.density) * 0.02;
-    renderer.setClearColor(scene.fog.color, 1);
-    terrainMat.color.lerp(target.terrain, 0.02);
-    keyLight.color.lerp(target.light, 0.02);
-    flies.material.color.lerp(target.fire, 0.02);
-
-    updateTerrain(t);
-    updateLeaves(t);
-    updateFlies(t);
-    updateFlocks(dt, t);
-
-    var doc = Math.max(1, document.body.scrollHeight - window.innerHeight);
-    var p = Math.min(1, scrollY / doc);
-    camera.position.y = 6 + p * 16;
-    camera.position.x = Math.sin(p * Math.PI * 1.4) * 8;
-    camera.lookAt(0, 2 + p * 6, -10);
-    terrain.rotation.y = p * 0.35;
-
-    renderer.render(scene, camera);
-  }
-
-  return {
-    start: function(){
-      try { if (init()) frame(); }
-      catch (e){ ok = false; if (cvs) cvs.style.display = 'none'; }
-    },
-    setBiome: setBiome,
-    live: function(){ return ok; }
-  };
-})();
-Forest.start();
-
-/* =========================================================
-   4. CANOPY OVERTURE
+   5. CANOPY OVERTURE
    ========================================================= */
 (function overture(){ try {
   var ov = document.getElementById('overture');
   var btn = document.getElementById('enter-btn');
+  if (!ov) return;
   var opened = false;
   function part(){
     if (opened) return;
     opened = true;
     ov.classList.add('open');
     document.body.classList.remove('locked');
-    Forest.setBiome('teak');
-    setTimeout(function(){
-      ov.classList.add('gone');
-      ov.style.display = 'none';
-      if (window.ScrollTrigger) ScrollTrigger.refresh();
-    }, 2900);
+    setTimeout(function(){ ov.classList.add('gone'); ov.style.display = 'none'; }, 2900);
   }
-  btn.addEventListener('click', part);
-  window.addEventListener('wheel', function(){ part(); }, {passive:true, once:false});
-  window.addEventListener('touchmove', function(){ part(); }, {passive:true});
+  if (btn) btn.addEventListener('click', part);
+  window.addEventListener('wheel', function(){ part(); }, { passive: true });
+  window.addEventListener('touchmove', function(){ part(); }, { passive: true });
   window.addEventListener('keydown', function(e){
     if (e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowDown') part();
   });
   if (REDUCED) part();
-  } catch (e){
-    document.body.classList.remove('locked');
-    var o = document.getElementById('overture'); if (o) o.style.display = 'none';
-  }
-})();
+} catch (e){
+  document.body.classList.remove('locked');
+  var o = document.getElementById('overture'); if (o) o.style.display = 'none';
+} })();
 
 /* =========================================================
-   5. REVEALS, PROGRESS, RAIL, BIOME SWITCHING
+   6. REVEALS, MULTI-PLANE PARALLAX, PROGRESS, NAV, BIOME
    ========================================================= */
 (function motion(){ try {
   var rvs = document.querySelectorAll('.rv');
-  if (window.gsap && window.ScrollTrigger && !REDUCED){
-    gsap.registerPlugin(ScrollTrigger);
-    rvs.forEach(function(el, i){
-      gsap.to(el, {
-        opacity: 1, y: 0, duration: 1.05, ease: 'power3.out',
-        scrollTrigger: { trigger: el, start: 'top 88%', once: true },
-        delay: (i % 4) * 0.06
-      });
-    });
-    gsap.utils.toArray('.bar').forEach(function(bar){
-      gsap.fromTo(bar, { width: '0%' }, {
-        width: (parseFloat(bar.getAttribute('data-w')) * 2.4) + '%',
-        duration: 1.4, ease: 'power2.out',
-        scrollTrigger: { trigger: bar, start: 'top 92%', once: true }
-      });
-    });
-    gsap.utils.toArray('.h-chapter').forEach(function(h){
-      gsap.fromTo(h, { letterSpacing: '0.02em' }, {
-        letterSpacing: '-0.015em', duration: 1.6, ease: 'power2.out',
-        scrollTrigger: { trigger: h, start: 'top 90%', once: true }
-      });
-    });
-  } else {
-    rvs.forEach(function(el){ el.style.opacity = 1; el.style.transform = 'none'; });
-    document.querySelectorAll('.bar').forEach(function(b){
-      b.style.width = (parseFloat(b.getAttribute('data-w')) * 2.4) + '%';
-    });
+  var bars = document.querySelectorAll('.bar');
+
+  function showAll(){
+    for (var i = 0; i < rvs.length; i++) rvs[i].classList.add('in');
+    for (var j = 0; j < bars.length; j++) bars[j].style.width = (parseFloat(bars[j].getAttribute('data-w')) * 2.2) + '%';
   }
+
+  if (!('IntersectionObserver' in window) || REDUCED){
+    showAll();
+  } else {
+    var revealIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (!en.isIntersecting) return;
+        en.target.classList.add('in');
+        revealIO.unobserve(en.target);
+      });
+    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.05 });
+    for (var i = 0; i < rvs.length; i++) revealIO.observe(rvs[i]);
+
+    var barIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (!en.isIntersecting) return;
+        en.target.style.width = (parseFloat(en.target.getAttribute('data-w')) * 2.2) + '%';
+        barIO.unobserve(en.target);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.2 });
+    for (var j = 0; j < bars.length; j++) barIO.observe(bars[j]);
+  }
+
+  // ---- multi-plane parallax + progress, one rAF-throttled scroll pass ----
+  var planes = [];
+  document.querySelectorAll('.plane').forEach(function(pl){
+    var attr = pl.getAttribute('data-par');
+    var rate = attr !== null ? parseFloat(attr)
+             : pl.classList.contains('fore') ? 0.26
+             : pl.classList.contains('mid')  ? 0.16
+             : -0.12;
+    planes.push({ el: pl, rate: rate, box: pl.closest('section') || pl.parentElement });
+  });
 
   var bar = document.getElementById('progress');
-  var rail = document.querySelectorAll('#railnav a');
-  function onScroll(){
-    var doc = Math.max(1, document.body.scrollHeight - window.innerHeight);
-    bar.style.width = Math.min(100, (window.scrollY / doc) * 100) + '%';
-  }
-  window.addEventListener('scroll', onScroll, {passive:true});
-  onScroll();
+  var ticking = false;
 
+  function pass(){
+    ticking = false;
+    var vh = window.innerHeight;
+    var doc = Math.max(1, document.body.scrollHeight - vh);
+    if (bar) bar.style.width = Math.min(100, (window.scrollY / doc) * 100) + '%';
+    if (REDUCED) return;
+    for (var i = 0; i < planes.length; i++){
+      var p = planes[i];
+      var r = p.box.getBoundingClientRect();
+      if (r.bottom < -120 || r.top > vh + 120) continue;
+      // -1 as the section enters from below, +1 as it leaves at the top.
+      var prog = 1 - (r.bottom / (vh + r.height)) * 2;
+      p.el.style.transform = 'translate3d(0,' + (prog * p.rate * 100).toFixed(2) + '%,0)';
+    }
+  }
+  function onScroll(){ if (!ticking){ ticking = true; requestAnimationFrame(pass); } }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
+  pass();
+
+  // ---- active chapter: biome tint + both navigations ----
+  var rail = document.querySelectorAll('[data-rail]');
   var sections = document.querySelectorAll('section.chapter');
   if ('IntersectionObserver' in window){
-    var io = new IntersectionObserver(function(entries){
+    var navIO = new IntersectionObserver(function(entries){
       entries.forEach(function(en){
         if (!en.isIntersecting) return;
         var id = en.target.id;
-        Forest.setBiome(en.target.getAttribute('data-biome'));
-        for (var i=0;i<rail.length;i++){
-          rail[i].classList.toggle('on', rail[i].getAttribute('data-rail') === id);
+        setBiome(en.target.getAttribute('data-biome'));
+        for (var i = 0; i < rail.length; i++){
+          var on = rail[i].getAttribute('data-rail') === id;
+          rail[i].classList.toggle('on', on);
+          if (on && rail[i].closest('#pillnav')){
+            var a = rail[i], holder = a.parentElement.parentElement;
+            holder.scrollTo({ left: a.offsetLeft - holder.clientWidth / 2 + a.offsetWidth / 2,
+                              behavior: REDUCED ? 'auto' : 'smooth' });
+          }
         }
       });
     }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
-    sections.forEach(function(s){ io.observe(s); });
+    sections.forEach(function(sec){ navIO.observe(sec); });
   }
-  } catch (e){
-    document.querySelectorAll('.rv').forEach(function(el){ el.style.opacity = 1; el.style.transform = 'none'; });
-  }
-})();
+} catch (e){
+  document.querySelectorAll('.rv').forEach(function(el){ el.classList.add('in'); });
+} })();
 
 /* =========================================================
-   6. BOARD FINANCIAL SIMULATOR
+   7. BOARD FINANCIAL SIMULATOR
    ========================================================= */
 (function simulator(){ try {
   var KEYS = 20, DAYS = 365, AVAILABLE = KEYS * DAYS; // 7,300 room nights
 
-  // Tier 01 mix is driven by the slider. Tiers 02 to 05 hold their contracted
-  // relative weights and absorb the remainder proportionally.
+  // Tier 01 takes the slider value. Tiers 02 to 05 rebalance proportionally
+  // at their contracted weights, so at the 35 percent default they land
+  // exactly on the contracted mix.
   var TIERS = [
     { id:'direct',    label:"Direct & Founders' Club", weight:null, comm:0.000 },
     { id:'consortia', label:'Luxury Consortia',        weight:25,   comm:0.110 },
-    { id:'dmc',       label:'Inbound Safari DMCs',     weight:25,   comm:0.165 },
-    { id:'family',    label:'Family Office Buyouts',   weight:12,   comm:0.030 },
-    { id:'ota',       label:'Fenced OTAs',             weight:8,    comm:0.200 }
+    { id:'dmc',       label:'Inbound Safari DMCs',     weight:20,   comm:0.165 },
+    { id:'ota',       label:'Domestic Luxe OTAs',      weight:10,   comm:0.190 },
+    { id:'family',    label:'Family Office Buyouts',   weight:10,   comm:0.030 }
   ];
-  var BASE_SUM = 70; // 25 + 25 + 12 + 8
+  var BASE_SUM = 65; // 25 + 20 + 10 + 10
   var CEILING = 0.115;
 
   var sAdr = document.getElementById('s-adr');
   var sOcc = document.getElementById('s-occ');
   var sDir = document.getElementById('s-dir');
+  if (!sAdr || !sOcc || !sDir) return;
+
   var oAdr = document.getElementById('o-adr');
   var oOcc = document.getElementById('o-occ');
   var oDir = document.getElementById('o-dir');
   var oNights = document.getElementById('o-nights');
+  var oSold = document.getElementById('o-soldnights');
   var oGross = document.getElementById('o-gross');
   var oComm = document.getElementById('o-comm');
   var oCommPct = document.getElementById('o-commpct');
   var oNet = document.getElementById('o-net');
+  var oPerKey = document.getElementById('o-perkey');
   var oVerdict = document.getElementById('o-verdict');
   var mixbars = document.getElementById('mixbars');
   var mixrows = document.getElementById('mixrows');
-  if (!sAdr) return;
 
   function inr(n){
     // Indian digit grouping: last three, then pairs.
@@ -1718,35 +2282,43 @@ Forest.start();
     if (rest) rest = rest.replace(/\B(?=(\d{2})+(?!\d))/g, ',');
     return '₹' + (rest ? rest + ',' + last3 : last3);
   }
-  function cr(n){ return '₹' + (n / 10000000).toFixed(2) + ' Cr'; }
+  function cr(n){
+    // Live Indian numbering: Crore above 1,00,00,000, Lakh below it.
+    if (n >= 10000000) return '₹' + (n / 10000000).toFixed(2) + ' Cr';
+    if (n >= 100000)   return '₹' + (n / 100000).toFixed(2) + ' L';
+    return inr(n);
+  }
   function nights(n){ return Math.round(n).toLocaleString('en-IN'); }
 
   function mixFor(directPct){
     var rest = 100 - directPct;
     return TIERS.map(function(t){
-      var pct = (t.weight === null) ? directPct : (t.weight / BASE_SUM) * rest;
-      return { id:t.id, label:t.label, comm:t.comm, pct:pct };
+      return { id:t.id, label:t.label, comm:t.comm,
+               pct:(t.weight === null) ? directPct : (t.weight / BASE_SUM) * rest };
     });
   }
 
-  var barsBuilt = false;
+  var built = false;
   function buildBars(mix){
     mixbars.innerHTML = '';
     mix.forEach(function(m){
       var row = document.createElement('div');
+      var tone = m.comm === 0 ? 'var(--goldsoft)'
+               : m.comm >= 0.18 ? 'var(--ember)'
+               : m.comm <= 0.05 ? 'var(--aurora)'
+               : 'rgba(201,162,39,.62)';
       row.innerHTML =
         '<div class="flex justify-between items-baseline mb-2">' +
           '<span class="font-display text-[.78rem] uppercase tracking-tight">' + m.label + '</span>' +
           '<span class="font-mono text-[.7rem] text-goldsoft" data-pct="' + m.id + '"></span>' +
         '</div>' +
         '<div class="h-[3px] bg-[rgba(255,255,255,.07)]">' +
-          '<div class="h-full" data-fill="' + m.id + '" style="width:0%;background:' +
-            (m.comm === 0 ? 'var(--goldsoft)' : (m.comm >= 0.18 ? 'var(--ember)' : 'rgba(201,162,39,.62)')) +
+          '<div class="h-full" data-fill="' + m.id + '" style="width:0%;background:' + tone +
           ';transition:width .45s cubic-bezier(.2,.8,.2,1)"></div>' +
         '</div>';
       mixbars.appendChild(row);
     });
-    barsBuilt = true;
+    built = true;
   }
 
   function render(){
@@ -1755,7 +2327,7 @@ Forest.start();
     var dir = parseFloat(sDir.value);
 
     var mix = mixFor(dir);
-    if (!barsBuilt) buildBars(mix);
+    if (!built) buildBars(mix);
 
     var sold = AVAILABLE * occ;
     var gross = adr * sold;
@@ -1768,14 +2340,16 @@ Forest.start();
     oAdr.textContent = inr(adr);
     oOcc.textContent = Math.round(occ * 100) + '%';
     oDir.textContent = dir + '%';
-    oNights.textContent = nights(sold);
+    if (oNights) oNights.textContent = nights(sold);
+    if (oSold) oSold.textContent = nights(sold) + ' room nights sold';
     oGross.textContent = cr(gross);
     oComm.textContent = cr(commCost);
     oCommPct.textContent = (blended * 100).toFixed(2) + '% blended';
     oNet.textContent = cr(net);
+    if (oPerKey) oPerKey.textContent = cr(net / KEYS) + ' per key';
 
     var within = blended <= CEILING;
-    oVerdict.textContent = within ? 'Within 11.5% ceiling' : 'Above 11.5% ceiling';
+    oVerdict.textContent = within ? 'Within < 11.5% Ceiling' : 'Above 11.5% Ceiling';
     oVerdict.style.color = within ? 'var(--goldsoft)' : 'var(--ember)';
     oComm.style.color = within ? 'var(--ember)' : '#ff7a4d';
 
@@ -1793,22 +2367,21 @@ Forest.start();
           '<td class="figure">' + m.pct.toFixed(1) + '%</td>' +
           '<td class="figure">' + nights(tierNights) + '</td>' +
           '<td class="figure">' + (m.comm * 100).toFixed(1) + '%</td>' +
-          '<td class="figure">' + (tierComm === 0 ? '₹0.00 Cr' : cr(tierComm)) + '</td>' +
+          '<td class="figure">' + (tierComm === 0 ? '₹0' : cr(tierComm)) + '</td>' +
         '</tr>';
     });
     mixrows.innerHTML = rows;
   }
 
-  [sAdr, sOcc, sDir].forEach(function(s){
-    s.addEventListener('input', render);
-    s.addEventListener('change', render);
+  [sAdr, sOcc, sDir].forEach(function(el){
+    el.addEventListener('input', render);
+    el.addEventListener('change', render);
   });
   render();
-  } catch (e){ /* the static figures in the markup remain readable */ }
-})();
+} catch (e){ /* the static figures in the markup remain readable */ } })();
 
 /* =========================================================
-   7. SMOOTH ANCHORS + ICON REBIND
+   8. SMOOTH ANCHORS + ICON REBIND
    ========================================================= */
 document.querySelectorAll('a[href^="#"]').forEach(function(a){
   a.addEventListener('click', function(e){
